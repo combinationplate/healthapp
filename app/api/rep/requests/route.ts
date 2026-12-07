@@ -78,5 +78,9 @@ export async function GET() {
     };
   });
 
+  // Requests assigned to this rep (claimed on /demand, or asked for directly)
+  // come first; the rest keep their newest-first order.
+  requests.sort((a, b) => Number(b.isDirectRequest) - Number(a.isDirectRequest));
+
   return NextResponse.json({ requests });
 }

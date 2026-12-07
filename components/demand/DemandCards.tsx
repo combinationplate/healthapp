@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { PublicRequest } from "@/lib/demand/data";
 import { formatRequestTopic } from "@/lib/ce-topics";
+import { savePendingClaim } from "@/lib/demand/pending-claim";
 
 function discColor(d: string): string {
   const s = d.toLowerCase();
@@ -27,6 +28,10 @@ export function DemandCards({ requests }: { requests: PublicRequest[] }) {
         body: JSON.stringify({ requestId: id }),
       });
       if (res.status === 401) {
+        // Not signed in. Keep the request they picked; the dashboard finishes
+        // the claim after signup or login (components/app/PendingClaim.tsx).
+        const picked = requests.find((r) => r.id === id);
+        savePendingClaim({ id, discipline: picked?.discipline, metro: picked?.metro });
         window.location.href = `/signup?type=sales&next=${encodeURIComponent("/demand")}`;
         return;
       }

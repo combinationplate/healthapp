@@ -8,6 +8,7 @@ import { AccreditationInline } from "@/src/components/AccreditationStrip";
 import { isAnyTopic, formatRequestTopic } from "@/lib/ce-topics";
 import { effectiveTerritory } from "@/lib/territory";
 import { renewalLine } from "@/lib/ce-profile";
+import { CLAIM_EVENT, arrivedToClaim } from "@/lib/demand/pending-claim";
 
 const TABS = [
   { id: "distribute", label: "Distribute" },
@@ -292,13 +293,29 @@ export function RepDashboard({ repId }: { repId?: string }) {
     professionalId: string;
   }[]>([]);
   
-  useEffect(() => {
+  const fetchRepRequests = useCallback(() => {
     fetch("/api/rep/requests", { credentials: "include" })
       .then((r) => r.json())
       .then((data) => {
         if (data.requests) setRepRequests(data.requests);
       });
   }, []);
+
+  useEffect(() => {
+    fetchRepRequests();
+  }, [fetchRepRequests]);
+
+  // "Claim this intro" on /demand, clicked before the visitor had an account,
+  // completes when the dashboard loads (components/app/PendingClaim.tsx).
+  // Reload the list and open the Requests tab so the claimed one is in view.
+  useEffect(() => {
+    const onClaim = () => {
+      fetchRepRequests();
+      setTab("requests");
+    };
+    window.addEventListener(CLAIM_EVENT, onClaim);
+    return () => window.removeEventListener(CLAIM_EVENT, onClaim);
+  }, [fetchRepRequests]);
 
   // Own email — used for test sends and to hide the self "network contact"
   // that a test send creates.
@@ -425,7 +442,14 @@ export function RepDashboard({ repId }: { repId?: string }) {
     setDiscoverLoading(true);
     fetchDiscover();
     // Brand-new rep: go straight to the free first send while they're here.
-    if (repStats.cesSentAllTime === 0) openSendCeModal(null, false, true);
+    // Exception: they came from "Claim this intro" on /demand. The request they
+    // picked is waiting in the Requests tab, so show that instead.
+    if (arrivedToClaim()) {
+      fetchRepRequests();
+      setTab("requests");
+    } else if (repStats.cesSentAllTime === 0) {
+      openSendCeModal(null, false, true);
+    }
   }
 
   async function handleSaveTerritory() {

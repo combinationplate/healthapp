@@ -3,7 +3,8 @@
  *
  * Routes:
  *   /ceu-sponsorship                 hub
- *   /ceu-sponsorship/[industry]      hospice, home-health, home-care, senior-living, rehab-hospitals
+ *   /ceu-sponsorship/[industry]      hospice, home-health, home-care, senior-living, rehab-hospitals,
+ *                                    behavioral-health
  *   /how-to-offer-ceus
  *   /lunch-and-learn-ceus
  *   /ceu-sponsorship-cost
@@ -19,6 +20,12 @@
  *    boards); ASWB ACE #2082 (most states, not New York); case management via
  *    the ACMA-CCMC reciprocity agreement; PT/OT/SLP through the Texas boards,
  *    other states by reciprocity only.
+ *  - Counselors (LPC), marriage and family therapists and psychologists: the
+ *    courses are NOT specifically approved for them. Never say or imply they
+ *    get credit; say acceptance varies by board and they should check first.
+ *  - The courses are self-paced and online. Some social work boards cap online
+ *    hours or require live ethics hours (Georgia: lib/ce-requirements/sw-data.ts).
+ *    Do not promise that a course fills a specific state requirement.
  *  - Price facts must match /pricing: $15 per CE credit hour, billed only when
  *    a professional opens the course, each rep's first opened course free, no
  *    platform or per-seat fees.
@@ -27,6 +34,7 @@
  */
 import type { Metadata } from "next";
 import type { Faq } from "@/lib/seo/landing";
+import type { InServiceTopic } from "@/lib/seo/in-service";
 
 export type SponsorSection = {
   heading: string;
@@ -45,14 +53,17 @@ export type SponsorPage = {
   intro: string[];
   sections: SponsorSection[];
   topicsFrom?: string; // in-service audience slug whose topic list to show
+  topics?: InServiceTopic[]; // page's own topic list; wins over topicsFrom
   topicsHeading?: string;
   faqs: Faq[];
+  /** Replaces the hero's "See pricing" button when set. */
+  secondaryCta?: { href: string; label: string };
 };
 
 export const SPONSOR_BASE = "https://pulsereferrals.com";
 export const SPONSOR_HUB_PATH = "/ceu-sponsorship";
 /** Bump when these pages meaningfully change (used by the sitemap). */
-export const SPONSOR_LAST_MODIFIED = "2026-11-11";
+export const SPONSOR_LAST_MODIFIED = "2026-11-23";
 /** Professions to pull live courses for (course_professions labels). */
 export const SPONSOR_PROFESSIONS = ["Nursing", "Social Work", "Case Management", "Case Mgmt"];
 
@@ -553,6 +564,71 @@ export const SPONSOR_INDUSTRIES: SponsorIndustry[] = [
       {
         q: "Can a mixed room of nurses, case managers and therapists all get credit?",
         a: "Usually, if you choose a course approved for each discipline in the room. Nearly every course covers nurses, social workers and case managers. Therapy approval runs through the Texas boards, so therapists in other states should confirm with their own board.",
+      },
+      FAQ_PRICE,
+      FAQ_CREDIT,
+      FAQ_COMPLIANCE,
+    ],
+  },
+  {
+    slug: "behavioral-health",
+    cardLabel: "Behavioral health",
+    path: `${SPONSOR_HUB_PATH}/behavioral-health`,
+    crumb: "Behavioral health",
+    title: "CEU Sponsorship for Behavioral Health Outreach Teams | Pulse",
+    description:
+      "Clinical outreach and business development reps: sponsor accredited CEUs for the social workers, nurses and case managers you call on. $15 per CE credit hour.",
+    h1: "CEU Sponsorship for Behavioral Health Outreach and Business Development",
+    answer:
+      "Clinical outreach and business development reps at treatment programs sponsor CEUs for the social workers, nurses and case managers they call on. On Pulse you send an accredited one-hour course or hand out a QR flyer, you are emailed when it is opened, and you pay $15 per CE credit hour only for courses that are opened. Your first one is free.",
+    intro: [
+      "Social workers and nurses need continuing education hours to renew, and most pay for them out of pocket. Professionals on Pulse ask for sponsored courses and wait for someone to pick them up. Many will take any topic, and the topic social workers name most often is ethics.",
+    ],
+    secondaryCta: { href: "/demand", label: "See who is asking →" },
+    sections: [
+      {
+        heading: "Where it fits in an outreach rep's week",
+        bullets: [
+          "After a visit to a private practice or community mental health center: send one course to the social worker you met.",
+          "Lunch-and-learns for a hospital social work or case management department, or for a group practice: put the QR flyer on the table.",
+          "Emergency department and inpatient psychiatric staff: the nurses and social workers there need hours too.",
+          "School social workers, employee assistance programs and primary care offices: one flyer covers every licensed social worker and nurse in the room.",
+          "For someone who already asked: the CE demand map shows professionals who have requested a course and are waiting for a sponsor.",
+        ],
+      },
+      {
+        heading: "Who can use the credit",
+        body: [
+          "The courses are approved for social workers through ASWB ACE (provider #2082), which most states accept, and for nurses through ANCC accreditation. Case managers can apply them to ACM and CCM renewal.",
+          "They are not specifically approved for professional counselors, marriage and family therapists or psychologists. Whether those boards accept an ASWB ACE or ANCC course varies by state, so ask counselors and therapists to check with their board before they count on the hours.",
+          "Every course is online and self-paced. A few social work boards limit online hours or want ethics hours taken live, and Georgia is one of them. Each professional's board has the final say on what counts.",
+        ],
+      },
+    ],
+    topics: [
+      { match: "post-traumatic stress disorder", title: "PTSD across the lifespan", why: "Therapeutic approaches and interventions for trauma, from childhood through older age." },
+      { match: "motivational interviewing", title: "Motivational interviewing", why: "A core skill for anyone helping a client decide to start treatment." },
+      { match: "always good news", title: "The ethics of delivering bad news", why: "Listed under ethics in the catalog. Practical for anyone who has hard conversations with families." },
+      { match: "mental health and the elderly", title: "Mental health in older adults: an ethical team approach", why: "A 1.5-hour ethics course that suits social workers and interdisciplinary teams." },
+      { match: "substance abuse in the elderly", title: "Substance use in older adults", why: "An ethics course on a problem that is easy to miss in older clients." },
+      { match: "human trafficking", title: "Identifying and responding to human trafficking", why: "Some states require this topic for renewal, so check your audience's state." },
+      { match: "mindfulness in medicine", title: "Mindfulness in patient care", why: "A lighter session that still carries a contact hour." },
+      { match: "art of active listening", title: "Active listening", why: "Short, practical and useful to every discipline." },
+      { match: "good grief", title: "Helping families cope after a loss", why: "For anyone who supports families through grief." },
+    ],
+    topicsHeading: "Courses that suit a behavioral health audience",
+    faqs: [
+      {
+        q: "Which courses suit a behavioral health audience?",
+        a: "PTSD, motivational interviewing, mental health and substance use in older adults, human trafficking, mindfulness, active listening, grief, and several ethics courses. Each is listed above with the matching accredited course.",
+      },
+      {
+        q: "Do you have courses on eating disorders, adolescents or specific therapy models?",
+        a: "Not yet. The catalog was written for nurses, social workers and case managers in medical and senior care settings, and most of it leans that way. The courses listed above are the ones that fit a behavioral health audience today.",
+      },
+      {
+        q: "Can licensed counselors and marriage and family therapists get credit?",
+        a: "The courses are approved for social workers, nurses and case managers. They are not specifically approved for professional counselors, marriage and family therapists or psychologists, and whether those boards accept them varies by state. Ask those professionals to check with their board first.",
       },
       FAQ_PRICE,
       FAQ_CREDIT,

@@ -20,6 +20,7 @@ export async function POST(request: Request) {
     state?: string;
     discipline?: string;
     facility?: string;
+    campaign?: string;
   };
   try {
     body = await request.json();
@@ -85,6 +86,13 @@ export async function POST(request: Request) {
   if (discipline) infoRows.push(["Discipline", discipline]);
   if (facility) infoRows.push(["Facility", facility]);
   if (location) infoRows.push(["Location", location]);
+  // Campaign tags from the signup link, e.g. "cold / email / bh-pilot-nc".
+  // Comes from the browser, so strip anything that is not plain text.
+  const campaign = String(body.campaign ?? "")
+    .replace(/[^a-zA-Z0-9_.\-\/ ]/g, "")
+    .slice(0, 200)
+    .trim();
+  if (campaign) infoRows.push(["Campaign", campaign]);
   infoRows.push([
     "Time",
     new Date().toLocaleString("en-US", { timeZone: "America/Chicago" }),

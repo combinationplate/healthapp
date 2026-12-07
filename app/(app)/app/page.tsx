@@ -2,6 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import { createClient as createServiceClient } from "@supabase/supabase-js";
 import { Resend } from "resend";
 import { AppDashboard } from "@/components/app/AppDashboard";
+import { PendingClaim } from "@/components/app/PendingClaim";
 import { getProfile } from "@/lib/supabase/getProfile";
 import type { ProfileRole } from "@/lib/supabase/getProfile";
 import { sendWelcomeNow } from "@/lib/drip/welcome";
@@ -50,6 +51,16 @@ export default async function AppPage() {
         .from("profiles")
         .update({ referral_source: meta.referral_source as string })
         .eq("id", user.id);
+    }
+    // Campaign tags from the signup link (utm_*). Separate update for the same
+    // reason: until sql/2026-11-23-signup-utm.sql runs this does nothing.
+    const tags: Record<string, string> = {};
+    for (const key of ["utm_source", "utm_medium", "utm_campaign"] as const) {
+      const value = meta[key];
+      if (typeof value === "string" && value) tags[key] = value.slice(0, 64);
+    }
+    if (Object.keys(tags).length > 0) {
+      await admin.from("profiles").update(tags).eq("id", user.id);
     }
     profile = { id: user.id, role, full_name: fullName };
   }
@@ -124,11 +135,15 @@ export default async function AppPage() {
   );
 
   return (
-    <AppDashboard
-      userId={user.id}
-      userEmail={user.email ?? ""}
-      userDisplayName={displayName ?? null}
-      initialRole={profile.role}
-    />
+    <>
+      {/* Finishes a "Claim this intro" started on /demand before signup. */}
+      <PendingClaim role={profile.role} />
+      <AppDashboard
+        userId={user.id}
+        userEmail={user.email ?? ""}
+        userDisplayName={displayName ?? null}
+        initialRole={profile.role}
+      />
+    </>
   );
 }

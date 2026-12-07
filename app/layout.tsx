@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Fraunces } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { UtmCapture } from "@/components/analytics/UtmCapture";
 import "./globals.css";
 
 const dmSans = DM_Sans({
@@ -64,6 +65,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
+        <UtmCapture />
         <Analytics />
       </body>
     </html>

@@ -68,7 +68,8 @@ export async function SponsorshipLanding({ page }: { page: SponsorPage }) {
   const isIndustry = page.path.startsWith(`${SPONSOR_HUB_PATH}/`);
   const url = `${SPONSOR_BASE}${page.path}`;
 
-  const topics: InServiceTopic[] = page.topicsFrom ? getAudience(page.topicsFrom)?.topics ?? [] : [];
+  const topics: InServiceTopic[] =
+    page.topics ?? (page.topicsFrom ? getAudience(page.topicsFrom)?.topics ?? [] : []);
   const courses: SeoCourse[] = topics.length > 0 ? await getCoursesForProfessions(SPONSOR_PROFESSIONS) : [];
 
   const jsonLd = [
@@ -119,7 +120,9 @@ export async function SponsorshipLanding({ page }: { page: SponsorPage }) {
         ))}
         <div className="sps-cta-row">
           <Link href="/signup?type=sales" className="sps-btn-primary">Start free — first CE on us</Link>
-          <Link href="/pricing" className="sps-btn-secondary">See pricing →</Link>
+          <Link href={page.secondaryCta?.href ?? "/pricing"} className="sps-btn-secondary">
+            {page.secondaryCta?.label ?? "See pricing →"}
+          </Link>
         </div>
       </header>
 

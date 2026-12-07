@@ -15,6 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2026-11-11: CEU-sponsorship hub, guides and industry pages; /about, /privacy, /terms;
   // /demand now renders per request.
   const sponsorPass = new Date(SPONSOR_LAST_MODIFIED);
+  // /about, /privacy, /terms were written 2026-11-11 and have not changed since.
+  const legalPass = new Date("2026-11-11");
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: base, lastModified: pricingPass, changeFrequency: "weekly", priority: 1.0 },
@@ -41,10 +43,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/accreditation`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/demand`, lastModified: sponsorPass, changeFrequency: "daily", priority: 0.8 },
     { url: `${base}/blog`, lastModified, changeFrequency: "weekly", priority: 0.7 },
-    { url: `${base}/about`, lastModified: sponsorPass, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${base}/about`, lastModified: legalPass, changeFrequency: "yearly", priority: 0.4 },
     { url: `${base}/contact`, lastModified, changeFrequency: "yearly", priority: 0.3 },
-    { url: `${base}/privacy`, lastModified: sponsorPass, changeFrequency: "yearly", priority: 0.2 },
-    { url: `${base}/terms`, lastModified: sponsorPass, changeFrequency: "yearly", priority: 0.2 },
+    { url: `${base}/privacy`, lastModified: legalPass, changeFrequency: "yearly", priority: 0.2 },
+    { url: `${base}/terms`, lastModified: legalPass, changeFrequency: "yearly", priority: 0.2 },
     { url: `${base}/signup`, lastModified, changeFrequency: "yearly", priority: 0.5 },
     { url: `${base}/login`, lastModified, changeFrequency: "yearly", priority: 0.2 },
   ];

@@ -3,10 +3,11 @@
 import { createClient } from "@/lib/supabase/client";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import React, { Suspense, useRef, useState, type FormEvent } from "react";
+import React, { Suspense, useEffect, useRef, useState, type FormEvent } from "react";
 import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import { isJunkFacility, JUNK_FACILITY_MESSAGE, NO_FACILITY_VALUE } from "@/lib/validation/facility";
 import { signupProblem } from "@/lib/validation/signup";
+import { captureUtm, readUtm, utmLabel } from "@/lib/attribution";
 
 const US_STATES = ["AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY","DC"];
 
@@ -48,6 +49,16 @@ function SignupForm() {
   // Bot traps: a field humans never see, and the time the form was opened.
   const [website, setWebsite] = useState("");
   const openedAt = useRef(Date.now());
+
+  // Campaign tags (utm_*) from the link that brought them here, saved by
+  // components/analytics/UtmCapture.tsx on whichever page they landed on.
+  // Someone who arrived from one of our emails gets that answer pre-filled.
+  useEffect(() => {
+    captureUtm(window.location.search);
+    if (readUtm()?.medium === "email") {
+      setReferralSource((prev) => prev || "Email from Pulse");
+    }
+  }, []);
 
   const isSales = role === "rep";
   const isManager = role === "manager";
@@ -95,6 +106,11 @@ function SignupForm() {
       referralSource === "Other" ? "Other: " + referralOther.trim() : referralSource;
     if (referral) metadata.referral_source = referral;
 
+    const utm = readUtm();
+    if (utm?.source) metadata.utm_source = utm.source;
+    if (utm?.medium) metadata.utm_medium = utm.medium;
+    if (utm?.campaign) metadata.utm_campaign = utm.campaign;
+
     const { data, error } = await supabase.auth.signUp({
       email,
       password,
@@ -129,6 +145,7 @@ function SignupForm() {
           discipline: isPro ? discipline : undefined,
           facility: isPro ? (noFacility ? NO_FACILITY_VALUE : facility) : undefined,
           referralSource: referral,
+          campaign: utmLabel(utm) || undefined,
         }),
       });
     } catch {
@@ -295,6 +312,7 @@ function SignupForm() {
               <option value="LinkedIn">LinkedIn</option>
               <option value="A colleague">A colleague</option>
               <option value="Email from H.I.S. Cornerstone">Email from H.I.S. Cornerstone</option>
+              <option value="Email from Pulse">Email from Pulse</option>
               <option value="Event / QR code">An event or QR code</option>
               <option value="Other">Other</option>
             </select>
