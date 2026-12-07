@@ -250,7 +250,7 @@ const [networkLoading, setNetworkLoading] = useState(true);
     <PageShell>
       <div className="space-y-6 pb-20 pt-6">
         <div>
-          <h1 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '26px', fontWeight: 800, color: '#0b1222', letterSpacing: '-0.01em', margin: 0 }}>Welcome, {welcomeName}</h1>
+          <h1 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '26px', fontWeight: 500, color: '#0b1222', letterSpacing: '-0.01em', margin: 0 }}>Welcome, {welcomeName}</h1>
           <p style={{ marginTop: '4px', fontSize: '13px', color: '#7a8ba8' }}>View your CE courses and network</p>
         </div>
 
@@ -290,7 +290,7 @@ const [networkLoading, setNetworkLoading] = useState(true);
             <SectionCard>
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3 mb-4">
               <div>
-                <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>My Courses</h2>
+                <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>My Courses</h2>
                 <p className="mt-1 text-[11px] text-[var(--ink-muted)]">CE courses sent to you by your reps</p>
               </div>
               <button type="button" className={BTN_PRIMARY} onClick={() => setRequestOpen(true)}>+ Request CE</button>
@@ -341,7 +341,7 @@ const [networkLoading, setNetworkLoading] = useState(true);
                             padding: '6px 12px',
                             textAlign: 'center',
                           }}>
-                            <div style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '20px', fontWeight: 800, color: '#0b1222', lineHeight: 1 }}>
+                            <div style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '20px', fontWeight: 800, color: '#0b1222', lineHeight: 1 }}>
                               {c.courseHours}
                             </div>
                             <div style={{ fontSize: '10px', fontWeight: 600, color: '#7a8ba8', marginTop: '2px' }}>
@@ -437,7 +437,7 @@ const [networkLoading, setNetworkLoading] = useState(true);
 
             <SectionCard>
             <div className="border-b border-[var(--border)] pb-3 mb-4">
-              <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Your Requests</h2>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Your Requests</h2>
             </div>
             {myRequests.length === 0 ? (
   <div className="py-8 text-center">
@@ -466,7 +466,7 @@ const [networkLoading, setNetworkLoading] = useState(true);
             <SectionCard>
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3 mb-4">
               <div>
-                <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>My CE Profile</h2>
+                <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>My CE Profile</h2>
                 <p className="mt-1 text-[11px] text-[var(--ink-muted)]">Optional — complete profiles get matched with a sponsor faster.</p>
               </div>
               <span style={{padding:'3px 10px',borderRadius:'20px',fontSize:'10px',fontWeight:700,background: [ceProfile.workSetting, ceProfile.renewMonth, ceProfile.hoursNeeded].filter(Boolean).length === 3 ? 'var(--green-glow)' : 'var(--gold-glow)',color: [ceProfile.workSetting, ceProfile.renewMonth, ceProfile.hoursNeeded].filter(Boolean).length === 3 ? 'var(--green)' : '#92670A'}}>
@@ -503,7 +503,7 @@ const [networkLoading, setNetworkLoading] = useState(true);
       {tab === "events" && (
         <SectionCard>
           <div className="border-b border-[var(--border)] pb-3 mb-4">
-            <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Upcoming Events</h2>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Upcoming Events</h2>
             <p className="mt-1 text-[11px] text-[var(--ink-muted)]">Events from your reps and in your area</p>
           </div>
           {proEventsLoading ? (
@@ -572,7 +572,7 @@ const [networkLoading, setNetworkLoading] = useState(true);
       {tab === "network" && (
         <SectionCard>
           <div className="border-b border-[var(--border)] pb-3 mb-4">
-            <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Your Network</h2>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Your Network</h2>
             <p className="mt-1 text-[11px] text-[var(--ink-muted)]">Sales reps connected to you</p>
           </div>
           {networkLoading ? (

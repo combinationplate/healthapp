@@ -13,7 +13,7 @@ export function LiaisonCallout() {
         maxWidth: 860,
         margin: "44px auto 0",
         padding: "0 24px",
-        fontFamily: "'DM Sans', system-ui, sans-serif",
+        fontFamily: "var(--font-body), system-ui, sans-serif",
       }}
     >
       <div
@@ -27,7 +27,7 @@ export function LiaisonCallout() {
       >
         <h2
           style={{
-            fontFamily: "'Fraunces', Georgia, serif",
+            fontFamily: "var(--font-display), Georgia, serif",
             fontSize: 20,
             fontWeight: 800,
             letterSpacing: "-0.3px",

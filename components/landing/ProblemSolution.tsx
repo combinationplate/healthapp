@@ -26,7 +26,7 @@ export default function ProblemSolution() {
             <p className="text-[13px] font-bold uppercase tracking-[.12em] text-blue">
               The Problem
             </p>
-            <h2 className="mt-5 font-serif text-[clamp(28px,3.5vw,40px)] font-extrabold leading-tight tracking-[-.02em]">
+            <h2 className="mt-5 font-serif text-[clamp(28px,3.5vw,40px)] font-medium leading-tight tracking-[-.02em]">
               Your Reps Spend $500 per Lunch. What Do They Get Back?
             </h2>
             <p className="mt-5 text-[17px] leading-[1.8] text-ink-soft">
@@ -58,7 +58,7 @@ export default function ProblemSolution() {
           <div className="flex min-h-[340px] flex-col justify-center gap-4 rounded-[var(--r-xl)] border border-[var(--border)] bg-cream p-8 sm:p-10">
             <div className="rounded-[var(--r-lg)] border border-[var(--border)] bg-white p-6">
               <div className="flex items-baseline justify-between gap-4">
-                <span className="font-serif text-[40px] font-black leading-none text-ink-muted">$500</span>
+                <span className="font-serif text-[40px] font-medium leading-none text-ink-muted">$500</span>
                 <span className="text-[12px] font-bold uppercase tracking-[.08em] text-ink-muted">One lunch-and-learn</span>
               </div>
               <p className="mt-3 text-[14px] leading-[1.6] text-ink-soft">
@@ -67,7 +67,7 @@ export default function ProblemSolution() {
             </div>
             <div className="rounded-[var(--r-lg)] border border-[rgba(36,85,255,.2)] bg-white p-6 shadow-[0_8px_30px_rgba(36,85,255,.08)]">
               <div className="flex items-baseline justify-between gap-4">
-                <span className="font-serif text-[40px] font-black leading-none text-blue">$15</span>
+                <span className="font-serif text-[40px] font-medium leading-none text-blue">$15</span>
                 <span className="text-[12px] font-bold uppercase tracking-[.08em] text-blue">One sponsored CE</span>
               </div>
               <p className="mt-3 text-[14px] leading-[1.6] text-ink-soft">
@@ -92,7 +92,7 @@ export default function ProblemSolution() {
             <p className="text-[13px] font-bold uppercase tracking-[.12em] text-teal">
               The Solution
             </p>
-            <h2 className="mt-5 font-serif text-[clamp(28px,3.5vw,40px)] font-extrabold leading-tight tracking-[-.02em]">
+            <h2 className="mt-5 font-serif text-[clamp(28px,3.5vw,40px)] font-medium leading-tight tracking-[-.02em]">
               Pulse Puts Everything Your Sales Team Needs in One Place
             </h2>
             <p className="mt-5 text-[17px] leading-[1.8] text-ink-soft">

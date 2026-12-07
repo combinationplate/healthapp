@@ -65,7 +65,7 @@ export default async function StartCoursePage({
         alignItems: "center",
         justifyContent: "center",
         padding: "24px",
-        fontFamily: "'DM Sans', system-ui, sans-serif",
+        fontFamily: "var(--font-body), system-ui, sans-serif",
         color: "#0b1222",
       }}
     >
@@ -87,7 +87,7 @@ export default async function StartCoursePage({
             </div>
             <h1
               style={{
-                fontFamily: "Fraunces, Georgia, serif",
+                fontFamily: "var(--font-display), Georgia, serif",
                 fontSize: 28,
                 lineHeight: 1.2,
                 margin: "0 0 8px",
@@ -136,7 +136,7 @@ export default async function StartCoursePage({
           <>
             <h1
               style={{
-                fontFamily: "Fraunces, Georgia, serif",
+                fontFamily: "var(--font-display), Georgia, serif",
                 fontSize: 24,
                 lineHeight: 1.25,
                 margin: "0 0 12px",

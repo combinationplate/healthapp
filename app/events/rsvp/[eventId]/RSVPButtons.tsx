@@ -74,7 +74,7 @@ export function RSVPClientButtons({
                   border: "1px solid rgba(11,18,34,0.08)", background: "white",
                   color: s === "going" ? "#0d9488"
                     : s === "declined" ? "#7a8ba8" : "#3b4963",
-                  fontFamily: "'DM Sans',system-ui,sans-serif",
+                  fontFamily: "var(--font-body),system-ui,sans-serif",
                 }}
               >
                 {labels[s]}
@@ -98,7 +98,7 @@ export function RSVPClientButtons({
           cursor: loading ? "not-allowed" : "pointer",
           opacity: loading ? 0.6 : 1,
           boxShadow: "0 2px 10px rgba(36,85,255,0.18)",
-          fontFamily: "'DM Sans',system-ui,sans-serif",
+          fontFamily: "var(--font-body),system-ui,sans-serif",
         }}
       >
         {loading ? "…" : "✓ I'll Be There"}
@@ -111,7 +111,7 @@ export function RSVPClientButtons({
             flex: 1, padding: "12px", borderRadius: "10px",
             border: "1px solid rgba(11,18,34,0.08)", background: "white",
             color: "#3b4963", fontSize: "14px", fontWeight: 600,
-            cursor: "pointer", fontFamily: "'DM Sans',system-ui,sans-serif",
+            cursor: "pointer", fontFamily: "var(--font-body),system-ui,sans-serif",
           }}
         >Maybe</button>
         <button
@@ -121,7 +121,7 @@ export function RSVPClientButtons({
             flex: 1, padding: "12px", borderRadius: "10px",
             border: "1px solid rgba(11,18,34,0.08)", background: "white",
             color: "#7a8ba8", fontSize: "14px", fontWeight: 600,
-            cursor: "pointer", fontFamily: "'DM Sans',system-ui,sans-serif",
+            cursor: "pointer", fontFamily: "var(--font-body),system-ui,sans-serif",
           }}
         >Can't Make It</button>
       </div>

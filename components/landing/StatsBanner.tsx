@@ -14,7 +14,7 @@ export default function StatsBanner() {
         <div className="grid gap-8 text-center sm:grid-cols-2 lg:grid-cols-4">
           {stats.map((s) => (
             <div key={s.desc}>
-              <div className={`font-serif text-[44px] font-black ${s.class}`}>
+              <div className={`font-serif text-[44px] font-medium ${s.class}`}>
                 {s.num}
               </div>
               <div className="text-[14px] font-medium text-white/55">

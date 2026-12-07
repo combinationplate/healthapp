@@ -23,7 +23,7 @@ export default async function RSVPPage({
     return (
       <div style={{
         minHeight: "100vh", display: "flex", alignItems: "center",
-        justifyContent: "center", fontFamily: "'DM Sans',system-ui,sans-serif",
+        justifyContent: "center", fontFamily: "var(--font-body),system-ui,sans-serif",
         background: "#f6f5f0",
       }}>
         <div style={{ textAlign: "center", padding: "40px" }}>
@@ -54,7 +54,7 @@ export default async function RSVPPage({
 
   return (
     <div style={{
-      minHeight: "100vh", fontFamily: "'DM Sans',system-ui,sans-serif",
+      minHeight: "100vh", fontFamily: "var(--font-body),system-ui,sans-serif",
       background: "#f6f5f0", display: "flex", alignItems: "center",
       justifyContent: "center", padding: "20px",
     }}>

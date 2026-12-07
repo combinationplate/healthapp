@@ -79,7 +79,7 @@ export function AppHeader({ displayName, roleLabel, onSwitchRole }: Props) {
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-white">
       <div className="mx-auto flex h-14 max-w-[1200px] items-center justify-between px-8">
-        <Link href="/app" className="flex items-center gap-2 font-[family-name:var(--font-fraunces)] text-xl font-extrabold text-[var(--ink)]">
+        <Link href="/app" className="flex items-center gap-2 font-[family-name:var(--font-display)] text-xl font-extrabold text-[var(--ink)]">
           <svg width={28} height={18} viewBox="0 0 36 24"><path d="M0 12 L8 12 L11 4 L15 20 L19 8 L22 14 L25 12 L36 12" fill="none" stroke="#2455FF" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round"/></svg>
           Pulse
         </Link>
@@ -165,7 +165,7 @@ export function AppHeader({ displayName, roleLabel, onSwitchRole }: Props) {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mb-3 flex items-start justify-between">
-              <h3 className="font-[family-name:var(--font-fraunces)] text-lg font-extrabold text-[var(--ink)]">
+              <h3 className="font-[family-name:var(--font-display)] text-lg font-extrabold text-[var(--ink)]">
                 Send us feedback
               </h3>
               <button
@@ -232,7 +232,7 @@ export function AppHeader({ displayName, roleLabel, onSwitchRole }: Props) {
           >
             {deleteState === "deleted" ? (
               <div className="py-2">
-                <h3 className="mb-2 font-[family-name:var(--font-fraunces)] text-lg font-extrabold text-[var(--ink)]">
+                <h3 className="mb-2 font-[family-name:var(--font-display)] text-lg font-extrabold text-[var(--ink)]">
                   Your account has been deleted
                 </h3>
                 <p className="text-sm text-[var(--ink-muted)]">Thanks for trying Pulse. Taking you home…</p>
@@ -240,7 +240,7 @@ export function AppHeader({ displayName, roleLabel, onSwitchRole }: Props) {
             ) : (
               <>
                 <div className="mb-3 flex items-start justify-between">
-                  <h3 className="font-[family-name:var(--font-fraunces)] text-lg font-extrabold text-[var(--ink)]">
+                  <h3 className="font-[family-name:var(--font-display)] text-lg font-extrabold text-[var(--ink)]">
                     Delete your Pulse account?
                   </h3>
                   <button

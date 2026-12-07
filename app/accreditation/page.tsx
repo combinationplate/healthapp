@@ -23,8 +23,8 @@ const ds = {
   blue: "#2455ff",
   teal: "#0d9488",
   border: "rgba(11,18,34,0.08)",
-  fontBody: "'DM Sans', system-ui, sans-serif",
-  fontDisplay: "'Fraunces', Georgia, serif",
+  fontBody: "var(--font-body), system-ui, sans-serif",
+  fontDisplay: "var(--font-display), Georgia, serif",
 };
 
 /* ── Discipline card data ───────────────────────────────────────── */
@@ -153,7 +153,7 @@ export default function AccreditationPage() {
         <div style={{ ...container, display: "flex", alignItems: "center", justifyContent: "space-between", height: "64px" }}>
           <a href="/" style={{ display: "flex", alignItems: "center", gap: "10px", textDecoration: "none" }}>
             <PulseLogo />
-            <span style={{ fontFamily: ds.fontDisplay, fontSize: "26px", fontWeight: 900, color: ds.ink }}>
+            <span style={{ fontFamily: ds.fontDisplay, fontSize: "26px", fontWeight: 500, color: ds.ink }}>
               Pulse
             </span>
           </a>
@@ -209,7 +209,7 @@ export default function AccreditationPage() {
           <h1 style={{
             fontFamily: ds.fontDisplay,
             fontSize: "clamp(32px, 5vw, 54px)",
-            fontWeight: 900,
+            fontWeight: 500,
             lineHeight: 1.1,
             letterSpacing: "-0.03em",
             margin: "0 0 20px",
@@ -299,7 +299,7 @@ export default function AccreditationPage() {
             <h2 style={{
               fontFamily: ds.fontDisplay,
               fontSize: "clamp(24px, 4vw, 34px)",
-              fontWeight: 800,
+              fontWeight: 500,
               color: ds.ink,
               margin: "0 0 14px",
               letterSpacing: "-0.02em",
@@ -365,7 +365,7 @@ export default function AccreditationPage() {
             <h2 style={{
               fontFamily: ds.fontDisplay,
               fontSize: "clamp(26px, 4vw, 38px)",
-              fontWeight: 800,
+              fontWeight: 500,
               color: ds.ink,
               margin: "0 0 14px",
               letterSpacing: "-0.02em",
@@ -478,7 +478,7 @@ export default function AccreditationPage() {
           <h2 style={{
             fontFamily: ds.fontDisplay,
             fontSize: "clamp(26px, 4vw, 38px)",
-            fontWeight: 800,
+            fontWeight: 500,
             color: ds.ink,
             margin: "0 0 16px",
             letterSpacing: "-0.02em",

@@ -88,10 +88,10 @@ export default function ForSalesTeamsPage() {
               <p className="text-[13px] font-bold uppercase tracking-[.12em] text-blue">
                 For Hospice, Home Health &amp; Rehab Sales Teams
               </p>
-              <h1 className="mt-4 font-serif text-[clamp(36px,5.5vw,64px)] font-black leading-[1.08] tracking-[-.03em]">
+              <h1 className="mt-4 font-serif text-[clamp(36px,5.5vw,64px)] font-medium leading-[1.08] tracking-[-.03em] text-balance">
                 Pair every in-service
                 <br />
-                with an <em className="italic text-blue">accredited CE course</em>.
+                with an <span className="text-blue">accredited CE course</span>.
               </h1>
               <p className="mx-auto mt-6 max-w-[680px] text-[19px] leading-[1.7] text-ink-soft">
                 Nurses, social workers, and case managers show up for the CE hours their license
@@ -128,7 +128,7 @@ export default function ForSalesTeamsPage() {
         <section className="bg-white py-[100px]">
           <Container>
             <p className="text-center text-[13px] font-bold uppercase tracking-[.12em] text-blue">How It Works</p>
-            <h2 className="mt-3 text-center font-serif text-[clamp(30px,4vw,44px)] font-extrabold tracking-[-.02em]">
+            <h2 className="mt-3 text-center font-serif text-[clamp(30px,4vw,44px)] font-medium tracking-[-.02em]">
               Send, Track, Follow Up.
             </h2>
             <p className="mx-auto mb-14 mt-4 max-w-[600px] text-center text-[17px] text-ink-soft">
@@ -166,7 +166,7 @@ export default function ForSalesTeamsPage() {
           <Container>
             <div className="mx-auto max-w-[780px]">
               <p className="text-center text-[13px] font-bold uppercase tracking-[.12em] text-ink-muted">FAQ</p>
-              <h2 className="mt-3 text-center font-serif text-[clamp(28px,3.5vw,40px)] font-extrabold tracking-[-.02em]">
+              <h2 className="mt-3 text-center font-serif text-[clamp(28px,3.5vw,40px)] font-medium tracking-[-.02em]">
                 Questions Sales Managers Ask
               </h2>
               <div className="mt-10">
@@ -187,7 +187,7 @@ export default function ForSalesTeamsPage() {
         {/* FINAL CTA */}
         <section className="bg-white py-[110px] text-center [background:radial-gradient(ellipse_50%_80%_at_30%_50%,rgba(36,85,255,.06),transparent),radial-gradient(ellipse_50%_60%_at_80%_40%,var(--teal-glow),transparent),var(--white)]">
           <Container>
-            <h2 className="font-serif text-[clamp(30px,4.5vw,48px)] font-black tracking-[-.02em]">
+            <h2 className="font-serif text-[clamp(30px,4.5vw,48px)] font-medium tracking-[-.02em]">
               Your first sponsored CE is on us.
             </h2>
             <p className="mx-auto mb-9 mt-3 max-w-[540px] text-[18px] text-ink-soft">

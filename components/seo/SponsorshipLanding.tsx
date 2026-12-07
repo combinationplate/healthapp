@@ -15,18 +15,18 @@ import {
 
 // Plain CSS string (same pattern as InServiceLanding) — avoids Tailwind purge issues.
 const CSS = `
-.sps-wrap{font-family:'DM Sans',system-ui,sans-serif;color:#0b1222;background:#f6f5f0}
+.sps-wrap{font-family:var(--font-body),system-ui,sans-serif;color:#0b1222;background:#f6f5f0}
 .sps-hero{max-width:900px;margin:0 auto;padding:56px 24px 8px}
 .sps-crumb{font-size:13px;font-weight:700;color:#7a8ba8;margin:0 0 14px}
 .sps-crumb a{color:#2455ff;text-decoration:none}
-.sps-hero h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(30px,5vw,44px);font-weight:900;letter-spacing:-1px;line-height:1.12;margin:0}
+.sps-hero h1{font-family:var(--font-display),Georgia,serif;font-size:clamp(30px,5vw,44px);font-weight:500;letter-spacing:-1px;line-height:1.12;margin:0}
 .sps-answer{background:#fff;border:1px solid rgba(11,18,34,0.08);border-left:3px solid #0d9488;border-radius:10px;padding:18px 20px;margin:22px 0 0;font-size:17px;color:#0b1222;line-height:1.65;font-weight:500}
 .sps-lead{font-size:16px;color:#3b4963;line-height:1.7;margin:16px 0 0}
 .sps-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
 .sps-btn-primary{display:inline-block;background:#2455ff;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:10px}
 .sps-btn-secondary{display:inline-block;background:#fff;color:#0b1222;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:10px;border:1px solid rgba(11,18,34,0.14)}
 .sps-section{max-width:900px;margin:46px auto;padding:0 24px}
-.sps-section h2{font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:800;letter-spacing:-0.5px;margin:0 0 6px}
+.sps-section h2{font-family:var(--font-display),Georgia,serif;font-size:26px;font-weight:500;letter-spacing:-0.5px;margin:0 0 6px}
 .sps-body{font-size:16px;color:#3b4963;line-height:1.7;margin:10px 0 0}
 .sps-list{list-style:disc;margin:12px 0 0;padding:0 0 0 22px}
 .sps-list li{font-size:16px;color:#3b4963;line-height:1.7;margin:8px 0 0}
@@ -46,7 +46,7 @@ const CSS = `
 .sps-faq h3{font-size:17px;font-weight:700;margin:22px 0 0}
 .sps-faq p{font-size:15px;color:#3b4963;line-height:1.7;margin:8px 0 0}
 .sps-final{background:linear-gradient(135deg,#1d44d8,#2455ff);color:#fff;padding:48px 24px;text-align:center;margin-top:52px}
-.sps-final h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(24px,4vw,30px);font-weight:800;margin:0}
+.sps-final h2{font-family:var(--font-display),Georgia,serif;font-size:clamp(24px,4vw,30px);font-weight:500;margin:0}
 .sps-final p{font-size:16px;opacity:0.95;margin:12px auto 0;max-width:580px;line-height:1.55}
 .sps-final a{display:inline-block;margin-top:22px;background:#fff;color:#1d44d8;text-decoration:none;font-weight:700;font-size:15px;padding:13px 28px;border-radius:10px}
 .sps-trust{max-width:900px;margin:26px auto;padding:0 24px 44px;color:#7a8ba8;font-size:13px;line-height:1.65;text-align:center}

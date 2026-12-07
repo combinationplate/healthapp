@@ -1538,7 +1538,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
     <PageShell>
       <div className="space-y-6 pb-20 pt-6">
         <div>
-          <h1 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '26px', fontWeight: 800, color: '#0b1222', letterSpacing: '-0.01em', margin: 0 }}>Your Dashboard</h1>
+          <h1 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '26px', fontWeight: 500, color: '#0b1222', letterSpacing: '-0.01em', margin: 0 }}>Your Dashboard</h1>
           <p style={{ marginTop: '4px', fontSize: '13px', color: '#7a8ba8' }}>Manage your network and send CE courses</p>
         </div>
 
@@ -1587,7 +1587,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '6px' }}>
               <span style={{ fontSize: '24px' }}>👋</span>
               <h3 style={{
-                fontFamily: "'Fraunces', Georgia, serif",
+                fontFamily: "var(--font-display), Georgia, serif",
                 fontSize: '18px', fontWeight: 800, color: '#0b1222', margin: 0,
               }}>Welcome to Pulse!</h3>
             </div>
@@ -1655,7 +1655,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                   background: 'none', border: 'none', padding: 0,
                   fontSize: '12px', fontWeight: 600, color: '#2455ff',
                   cursor: 'pointer', textDecoration: 'underline', textUnderlineOffset: '2px',
-                  fontFamily: "'DM Sans', system-ui, sans-serif",
+                  fontFamily: "var(--font-body), system-ui, sans-serif",
                 }}
               >
                 Send yourself a test CE first →
@@ -1675,7 +1675,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
         {tab === "discover" && (
           <SectionCard>
             <div className="border-b border-[var(--border)] pb-3 mb-4">
-              <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Professionals Seeking CEs</h2>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>Professionals Seeking CEs</h2>
               <p className="mt-1 text-[11px] text-[var(--ink-muted)]">Professionals looking for CE courses — newest requests first. Send a course to introduce yourself.</p>
               {repHomeState && (
                 <p className="mt-1 text-[11px] text-[var(--ink-muted)]">
@@ -1825,7 +1825,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                           color: inNetwork ? '#0d9488' : '#2455ff',
                           fontWeight:600,
                           cursor:'pointer',
-                          fontFamily:"'DM Sans', system-ui, sans-serif",
+                          fontFamily:"var(--font-body), system-ui, sans-serif",
                           transition:'all 0.15s',
                         }}
                       >
@@ -1852,7 +1852,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
 {tab === "requests" && (
   <SectionCard>
     <div className="border-b border-[var(--border)] pb-3 mb-4">
-      <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>CE Requests</h2>
+      <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>CE Requests</h2>
       <p className="mt-1 text-[11px] text-[var(--ink-muted)]">Professionals requesting CE courses</p>
     </div>
     {repRequests.length === 0 ? (
@@ -1930,7 +1930,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
           <div className="space-y-6">
             <SectionCard>
               <div className="border-b border-[var(--border)] pb-3 mb-4">
-                <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>CE Course Distribution Tools</h2>
+                <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>CE Course Distribution Tools</h2>
               </div>
               <p className="text-xs text-[var(--ink-soft)] mb-4">QR codes, flyers, and bulk send.</p>
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
@@ -2103,7 +2103,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                   fontWeight: 700,
                                   color: "#0b1222",
                                   textAlign: "center",
-                                  fontFamily: "'DM Sans', system-ui, sans-serif",
+                                  fontFamily: "var(--font-body), system-ui, sans-serif",
                                 }}
                               />
                             )}
@@ -2318,7 +2318,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                     background: "#ffffff",
                                     position: "relative",
                                     overflow: "hidden",
-                                    fontFamily: "'DM Sans', sans-serif",
+                                    fontFamily: "var(--font-body), sans-serif",
                                     boxSizing: "border-box" as const,
                                     display: "flex",
                                     flexDirection: "column" as const,
@@ -2402,7 +2402,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                         </div>
                                         <div
                                           style={{
-                                            fontFamily: "'Fraunces', serif",
+                                            fontFamily: "var(--font-display), serif",
                                             fontSize: flyerSize === "print" ? "34px" : "38px",
                                             fontWeight: 900,
                                             color: "#ffffff",
@@ -2470,7 +2470,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                       />
                                       <h1
                                         style={{
-                                          fontFamily: "'Fraunces', serif",
+                                          fontFamily: "var(--font-display), serif",
                                           fontSize: flyerSize === "print" ? "46px" : "54px",
                                           fontWeight: 900,
                                           lineHeight: 1.05,
@@ -2890,7 +2890,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                       </svg>
                                       <span
                                         style={{
-                                          fontFamily: "'Fraunces', serif",
+                                          fontFamily: "var(--font-display), serif",
                                           fontSize: flyerSize === "print" ? "13px" : "14px",
                                           fontWeight: 900,
                                           color: "#0b1222",
@@ -3204,7 +3204,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
         {tab === "network" && (
           <SectionCard>
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '12px', borderBottom: '1px solid rgba(11,18,34,0.08)', paddingBottom: '14px', marginBottom: '16px' }}>
-              <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>My Network</h2>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>My Network</h2>
               <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
                 <button
                   type="button"
@@ -3232,7 +3232,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                   color: filter === f ? '#2455ff' : '#3b4963',
                   cursor: 'pointer',
                   whiteSpace: 'nowrap',
-                  fontFamily: "'DM Sans', system-ui, sans-serif",
+                  fontFamily: "var(--font-body), system-ui, sans-serif",
                 }}>
                   {f} {f === "All" ? `(${professionals.length})` : ""}
                 </button>
@@ -3244,7 +3244,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
               <div style={{ padding: '48px 24px', textAlign: 'center' }}>
                 <div style={{ fontSize: '48px', marginBottom: '16px' }}>👥</div>
                 <h3 style={{
-                  fontFamily: "'Fraunces', Georgia, serif",
+                  fontFamily: "var(--font-display), Georgia, serif",
                   fontSize: '20px', fontWeight: 800, color: '#0b1222', marginBottom: '8px',
                 }}>Build your referral network</h3>
                 <p style={{ fontSize: '14px', color: '#7a8ba8', maxWidth: '360px', margin: '0 auto 24px', lineHeight: 1.6 }}>
@@ -3377,7 +3377,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                               color: '#2455ff',
                               fontWeight: 600,
                               cursor: 'pointer',
-                              fontFamily: "'DM Sans', system-ui, sans-serif",
+                              fontFamily: "var(--font-body), system-ui, sans-serif",
                               transition: 'all 0.15s',
                               whiteSpace: 'nowrap',
                             }}
@@ -3412,10 +3412,10 @@ export function RepDashboard({ repId }: { repId?: string }) {
             <SectionCard>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", borderBottom: "1px solid rgba(11,18,34,0.08)", paddingBottom: "14px", marginBottom: "16px" }}>
                 <div>
-                  <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Events</h2>
+                  <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Events</h2>
                   <p style={{ marginTop: "3px", fontSize: "11px", color: "#7a8ba8" }}>Create and manage lunch & learns, dinners, and workshops</p>
                 </div>
-                <button type="button" onClick={() => setCreateEventOpen(true)} style={{ borderRadius: "10px", background: "#2455ff", padding: "10px 20px", fontSize: "13px", fontWeight: 700, color: "white", border: "none", cursor: "pointer", boxShadow: "0 2px 10px rgba(36,85,255,0.18)", fontFamily: "'DM Sans', system-ui, sans-serif" }}>+ Create Event</button>
+                <button type="button" onClick={() => setCreateEventOpen(true)} style={{ borderRadius: "10px", background: "#2455ff", padding: "10px 20px", fontSize: "13px", fontWeight: 700, color: "white", border: "none", cursor: "pointer", boxShadow: "0 2px 10px rgba(36,85,255,0.18)", fontFamily: "var(--font-body), system-ui, sans-serif" }}>+ Create Event</button>
               </div>
 
               {eventsLoading ? (
@@ -3423,7 +3423,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
               ) : events.filter((e) => e.status !== "cancelled").length === 0 ? (
                 <div style={{ padding: "48px 0", textAlign: "center" }}>
                   <div style={{ fontSize: "48px", marginBottom: "16px" }}>📅</div>
-                  <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "20px", fontWeight: 800, color: "#0b1222", marginBottom: "8px" }}>No events yet</h3>
+                  <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "20px", fontWeight: 800, color: "#0b1222", marginBottom: "8px" }}>No events yet</h3>
                   <p style={{ fontSize: "14px", color: "#7a8ba8", maxWidth: "360px", margin: "0 auto 24px", lineHeight: 1.6 }}>Create a lunch & learn or networking dinner to bring professionals together. They can RSVP right from their dashboard.</p>
                   <button type="button" onClick={() => setCreateEventOpen(true)} style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "#2455ff", color: "white", fontWeight: 700, padding: "12px 24px", borderRadius: "10px", border: "none", fontSize: "14px", cursor: "pointer", boxShadow: "0 2px 10px rgba(36,85,255,0.18)" }}>+ Create Event</button>
                 </div>
@@ -3478,9 +3478,9 @@ export function RepDashboard({ repId }: { repId?: string }) {
                         )}
                         {!isPast && (
                           <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-                            <button type="button" onClick={() => { setInviteModalEvent(evt); setInviteSelectedPros([]); setInviteGuestRows([{ name: "", email: "" }]); setInviteResults(null); }} style={{ fontSize: "12px", padding: "7px 16px", borderRadius: "10px", border: "1.5px solid #2455ff", background: "white", color: "#2455ff", fontWeight: 600, cursor: "pointer", fontFamily: "'DM Sans', system-ui, sans-serif" }}>Invite People</button>
-                            <button type="button" onClick={() => { navigator.clipboard.writeText(`${window.location.origin}/events/rsvp/${evt.id}`); }} style={{ fontSize: "12px", padding: "7px 16px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", background: "white", color: "#3b4963", fontWeight: 600, cursor: "pointer", fontFamily: "'DM Sans', system-ui, sans-serif" }}>Copy Link</button>
-                            <button type="button" onClick={() => handleCancelEvent(evt.id)} style={{ fontSize: "12px", padding: "7px 16px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", background: "white", color: "#7a8ba8", fontWeight: 600, cursor: "pointer", fontFamily: "'DM Sans', system-ui, sans-serif" }}>Cancel Event</button>
+                            <button type="button" onClick={() => { setInviteModalEvent(evt); setInviteSelectedPros([]); setInviteGuestRows([{ name: "", email: "" }]); setInviteResults(null); }} style={{ fontSize: "12px", padding: "7px 16px", borderRadius: "10px", border: "1.5px solid #2455ff", background: "white", color: "#2455ff", fontWeight: 600, cursor: "pointer", fontFamily: "var(--font-body), system-ui, sans-serif" }}>Invite People</button>
+                            <button type="button" onClick={() => { navigator.clipboard.writeText(`${window.location.origin}/events/rsvp/${evt.id}`); }} style={{ fontSize: "12px", padding: "7px 16px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", background: "white", color: "#3b4963", fontWeight: 600, cursor: "pointer", fontFamily: "var(--font-body), system-ui, sans-serif" }}>Copy Link</button>
+                            <button type="button" onClick={() => handleCancelEvent(evt.id)} style={{ fontSize: "12px", padding: "7px 16px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", background: "white", color: "#7a8ba8", fontWeight: 600, cursor: "pointer", fontFamily: "var(--font-body), system-ui, sans-serif" }}>Cancel Event</button>
                           </div>
                         )}
                       </div>
@@ -3552,7 +3552,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
 
               <SectionCard>
                 <div className="border-b border-[var(--border)] pb-3 mb-4">
-                  <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>CE History</h2>
+                  <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>CE History</h2>
                 </div>
 
                 {/* Filter pills */}
@@ -3581,7 +3581,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                       <>
                         <div style={{ fontSize: '48px', marginBottom: '16px' }}>📬</div>
                         <h3 style={{
-                          fontFamily: "'Fraunces', Georgia, serif",
+                          fontFamily: "var(--font-display), Georgia, serif",
                           fontSize: '20px', fontWeight: 800, color: '#0b1222', marginBottom: '8px',
                         }}>No CE courses sent yet</h3>
                         <p style={{ fontSize: '14px', color: '#7a8ba8', maxWidth: '360px', margin: '0 auto 24px', lineHeight: 1.6 }}>
@@ -3690,7 +3690,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                       padding: "2px 0",
                                       textDecoration: "underline",
                                       textUnderlineOffset: "2px",
-                                      fontFamily: "'DM Sans', system-ui, sans-serif",
+                                      fontFamily: "var(--font-body), system-ui, sans-serif",
                                     }}
                                   >
                                     {reminderSending === row.id ? "Sending…" : "Remind"}
@@ -3733,7 +3733,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
             <SectionCard>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '16px' }}>
                 <div>
-                  <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>
+                  <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: 0 }}>
                     {billingUsage ? new Date(billingUsage.periodStart).toLocaleDateString("en-US", { month: "long", year: "numeric" }) : "Current Period"}
                   </h2>
                   <p style={{ fontSize: '12px', color: '#7a8ba8', marginTop: '3px' }}>
@@ -3748,13 +3748,13 @@ export function RepDashboard({ repId }: { repId?: string }) {
                 <>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', marginBottom: '16px' }}>
                     <div style={{ background: '#f6f5f0', borderRadius: '12px', padding: '18px', textAlign: 'center' }}>
-                      <div style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '32px', fontWeight: 900, color: '#0b1222' }}>
+                      <div style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '32px', fontWeight: 500, color: '#0b1222' }}>
                         {billingUsage.ceCount}
                       </div>
                       <div style={{ fontSize: '12px', color: '#7a8ba8', marginTop: '3px' }}>CEs redeemed</div>
                     </div>
                     <div style={{ background: '#f6f5f0', borderRadius: '12px', padding: '18px', textAlign: 'center' }}>
-                      <div style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '32px', fontWeight: 900, color: '#0b1222' }}>
+                      <div style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '32px', fontWeight: 500, color: '#0b1222' }}>
                         ${(billingUsage.totalCents / 100).toFixed(2)}
                       </div>
                       <div style={{ fontSize: '12px', color: '#7a8ba8', marginTop: '3px' }}>Estimated cost</div>
@@ -3767,7 +3767,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
             {/* Usage Breakdown */}
             {billingUsage && billingUsage.lineItems.length > 0 && (
               <SectionCard>
-                <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: '0 0 14px' }}>
+                <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: '0 0 14px' }}>
                   Usage This Month
                 </h2>
                 <div style={{ overflowX: 'auto' }}>
@@ -3801,7 +3801,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
 
             {/* Past Invoices */}
             <SectionCard>
-              <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: '0 0 14px' }}>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: '0 0 14px' }}>
                 Invoices
               </h2>
               {billingInvoices.length === 0 ? (
@@ -3848,7 +3848,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
 
             {/* Billing Settings */}
             <SectionCard>
-              <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: '0 0 14px' }}>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '16px', fontWeight: 800, color: '#0b1222', margin: '0 0 14px' }}>
                 Billing Settings
               </h2>
               <form onSubmit={async (e) => {
@@ -3876,7 +3876,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                     value={billingSetupForm.billingEmail}
                     onChange={e => setBillingSetupForm(f => ({ ...f, billingEmail: e.target.value }))}
                     placeholder="your@email.com"
-                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(11,18,34,0.08)', fontSize: '14px', fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: 'border-box' }}
+                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(11,18,34,0.08)', fontSize: '14px', fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: 'border-box' }}
                   />
                 </div>
                 <button
@@ -3888,7 +3888,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                     cursor: billingSetupSaving ? 'not-allowed' : 'pointer',
                     opacity: billingSetupSaving ? 0.6 : 1,
                     boxShadow: '0 2px 10px rgba(36,85,255,0.18)',
-                    fontFamily: "'DM Sans', system-ui, sans-serif",
+                    fontFamily: "var(--font-body), system-ui, sans-serif",
                     width: 'fit-content',
                   }}
                 >{billingSetupSaving ? "Saving…" : billingSettings ? "Update" : "Set Up Billing"}</button>
@@ -3907,7 +3907,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
           <div className="fixed inset-0 z-[300] flex items-center justify-center bg-[var(--ink)]/50 backdrop-blur-sm" onClick={() => !sendCeSaving && setSendCeOpen(false)}>
             <div className="w-[92%] max-w-[520px] rounded-xl border border-[var(--border)] bg-white p-6 shadow-lg max-h-[90vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
               <div className="flex justify-between items-start mb-4">
-                <h3 className="font-[family-name:var(--font-fraunces)] text-lg font-extrabold text-[var(--ink)]">{sendCeTestMode ? "Send Yourself a Test CE" : sendCeFirstSuccess ? "Your First CE Is Sent" : sendCeNewMode && repStats.cesSentAllTime === 0 ? "Send Your First CE — It's On Us" : "Send CE Course"}</h3>
+                <h3 className="font-[family-name:var(--font-display)] text-lg font-extrabold text-[var(--ink)]">{sendCeTestMode ? "Send Yourself a Test CE" : sendCeFirstSuccess ? "Your First CE Is Sent" : sendCeNewMode && repStats.cesSentAllTime === 0 ? "Send Your First CE — It's On Us" : "Send CE Course"}</h3>
                 <button type="button" className="rounded-full bg-[var(--cream)] w-8 h-8 flex items-center justify-center text-[var(--ink-soft)] hover:bg-[var(--border)]" onClick={() => !sendCeSaving && setSendCeOpen(false)} aria-label="Close">×</button>
               </div>
               {sendCeSuccess && sendCeFirstSuccess ? (
@@ -3975,7 +3975,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                           background: 'none', border: 'none', padding: 0, marginTop: '6px',
                           fontSize: '12px', fontWeight: 600, color: '#2455ff', cursor: 'pointer',
                           textDecoration: 'underline', textUnderlineOffset: '2px',
-                          fontFamily: "'DM Sans', system-ui, sans-serif",
+                          fontFamily: "var(--font-body), system-ui, sans-serif",
                         }}
                       >
                         + Send to someone new
@@ -4044,7 +4044,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                             background: 'none', border: 'none', padding: 0, justifySelf: 'start',
                             fontSize: '12px', fontWeight: 600, color: '#2455ff', cursor: 'pointer',
                             textDecoration: 'underline', textUnderlineOffset: '2px',
-                            fontFamily: "'DM Sans', system-ui, sans-serif",
+                            fontFamily: "var(--font-body), system-ui, sans-serif",
                           }}
                         >
                           ← Choose from my network instead
@@ -4100,7 +4100,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                 borderRadius: '10px',
                                 border: '1px solid rgba(11,18,34,0.08)',
                                 fontSize: '13px',
-                                fontFamily: "'DM Sans', system-ui, sans-serif",
+                                fontFamily: "var(--font-body), system-ui, sans-serif",
                                 background: '#f6f5f0',
                                 boxSizing: 'border-box' as const,
                                 outline: 'none',
@@ -4128,7 +4128,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                                     background: isActive ? 'rgba(36,85,255,0.08)' : '#ffffff',
                                     color: isActive ? '#2455ff' : '#3b4963',
                                     cursor: 'pointer',
-                                    fontFamily: "'DM Sans', system-ui, sans-serif",
+                                    fontFamily: "var(--font-body), system-ui, sans-serif",
                                     transition: 'all 0.15s',
                                   }}
                                 >
@@ -4296,7 +4296,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                           color: sendCeCourses.length === 0 ? '#a8aeb9' : '#2455ff',
                           cursor: sendCeCourses.length === 0 ? 'default' : 'pointer',
                           textDecoration: 'underline', textUnderlineOffset: '2px',
-                          fontFamily: "'DM Sans', system-ui, sans-serif",
+                          fontFamily: "var(--font-body), system-ui, sans-serif",
                         }}
                       >
                         {previewLoading ? "Loading preview…" : "Preview the exact email →"}
@@ -4386,7 +4386,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
           <div className="fixed inset-0 z-[300] flex items-center justify-center bg-[var(--ink)]/50 backdrop-blur-sm" onClick={() => !addSaving && setAddOpen(false)}>
             <div className="w-[92%] max-w-[560px] rounded-xl border border-[var(--border)] bg-white p-6 shadow-lg max-h-[90vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
               <div className="flex justify-between items-start mb-4">
-                <h3 className="font-[family-name:var(--font-fraunces)] text-lg font-extrabold text-[var(--ink)]">Add Professional</h3>
+                <h3 className="font-[family-name:var(--font-display)] text-lg font-extrabold text-[var(--ink)]">Add Professional</h3>
                 <button type="button" className="rounded-full bg-[var(--cream)] w-8 h-8 flex items-center justify-center text-[var(--ink-soft)] hover:bg-[var(--border)]" onClick={() => !addSaving && setAddOpen(false)} aria-label="Close">×</button>
               </div>
               <form onSubmit={handleAddProfessional} className="grid gap-3">
@@ -4537,7 +4537,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
           {/* Header */}
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "20px" }}>
             <div>
-              <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Import Professionals</h3>
+              <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Import Professionals</h3>
               <p style={{ fontSize: "13px", color: "#7a8ba8", marginTop: "4px" }}>Upload a CSV to add multiple professionals at once.</p>
             </div>
             <button type="button" onClick={resetImportModal} style={{ background: "none", border: "none", fontSize: "22px", cursor: "pointer", color: "#7a8ba8", lineHeight: 1 }}>×</button>
@@ -4688,7 +4688,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
           <div style={{ position: "fixed", inset: 0, zIndex: 300, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(10,18,34,0.55)", backdropFilter: "blur(4px)", padding: "16px" }} onClick={() => !eventSaving && setCreateEventOpen(false)}>
             <div style={{ width: "100%", maxWidth: "560px", background: "white", borderRadius: "16px", padding: "28px", boxShadow: "0 20px 60px rgba(0,0,0,0.15)", maxHeight: "92vh", overflowY: "auto" }} onClick={(e) => e.stopPropagation()}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "20px" }}>
-                <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Create Event</h3>
+                <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Create Event</h3>
                 <button type="button" onClick={() => !eventSaving && setCreateEventOpen(false)} style={{ background: "none", border: "none", fontSize: "22px", cursor: "pointer", color: "#7a8ba8", lineHeight: 1 }}>×</button>
               </div>
               <form onSubmit={handleCreateEvent} style={{ display: "grid", gap: "16px" }}>
@@ -4696,63 +4696,63 @@ export function RepDashboard({ repId }: { repId?: string }) {
                   <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "8px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Type</label>
                   <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px" }}>
                     {[{ id: "lunch_and_learn", label: "🍽️ Lunch & Learn" }, { id: "networking_dinner", label: "🥂 Networking Dinner" }, { id: "workshop", label: "📋 Workshop" }, { id: "in_service", label: "🏥 In-Service" }].map((t) => (
-                      <button key={t.id} type="button" onClick={() => setEventForm((f) => ({ ...f, eventType: t.id }))} style={{ padding: "10px 12px", borderRadius: "10px", fontSize: "13px", fontWeight: 600, textAlign: "left", border: eventForm.eventType === t.id ? "2px solid #2455ff" : "1px solid rgba(11,18,34,0.08)", background: eventForm.eventType === t.id ? "rgba(36,85,255,0.06)" : "white", color: eventForm.eventType === t.id ? "#2455ff" : "#3b4963", cursor: "pointer", fontFamily: "'DM Sans', system-ui, sans-serif" }}>{t.label}</button>
+                      <button key={t.id} type="button" onClick={() => setEventForm((f) => ({ ...f, eventType: t.id }))} style={{ padding: "10px 12px", borderRadius: "10px", fontSize: "13px", fontWeight: 600, textAlign: "left", border: eventForm.eventType === t.id ? "2px solid #2455ff" : "1px solid rgba(11,18,34,0.08)", background: eventForm.eventType === t.id ? "rgba(36,85,255,0.06)" : "white", color: eventForm.eventType === t.id ? "#2455ff" : "#3b4963", cursor: "pointer", fontFamily: "var(--font-body), system-ui, sans-serif" }}>{t.label}</button>
                     ))}
                   </div>
                 </div>
                 <div>
                   <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Event Name</label>
-                  <input type="text" required value={eventForm.title} onChange={(e) => setEventForm((f) => ({ ...f, title: e.target.value }))} placeholder="Ethics in Elderly Care — Lunch & Learn" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                  <input type="text" required value={eventForm.title} onChange={(e) => setEventForm((f) => ({ ...f, title: e.target.value }))} placeholder="Ethics in Elderly Care — Lunch & Learn" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                 </div>
                 <div>
                   <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Description (optional)</label>
-                  <textarea value={eventForm.description} onChange={(e) => setEventForm((f) => ({ ...f, description: e.target.value }))} placeholder="Join us for lunch and a discussion on…" rows={3} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "13px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box", resize: "none" }} />
+                  <textarea value={eventForm.description} onChange={(e) => setEventForm((f) => ({ ...f, description: e.target.value }))} placeholder="Join us for lunch and a discussion on…" rows={3} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "13px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box", resize: "none" }} />
                 </div>
                 <div>
                   <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>External Link (optional)</label>
-                  <input type="url" value={eventForm.externalUrl} onChange={(e) => setEventForm((f) => ({ ...f, externalUrl: e.target.value }))} placeholder="https://eventbrite.com/your-event" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                  <input type="url" value={eventForm.externalUrl} onChange={(e) => setEventForm((f) => ({ ...f, externalUrl: e.target.value }))} placeholder="https://eventbrite.com/your-event" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                   <p style={{ fontSize: "11px", color: "#7a8ba8", marginTop: "4px" }}>If you have an existing signup page, paste it here. It'll be the primary link in invitations.</p>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Date</label>
-                    <input type="date" required value={eventForm.startsAt} onChange={(e) => setEventForm((f) => ({ ...f, startsAt: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                    <input type="date" required value={eventForm.startsAt} onChange={(e) => setEventForm((f) => ({ ...f, startsAt: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                   </div>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Time</label>
-                    <input type="time" required value={eventForm.startsAtTime} onChange={(e) => setEventForm((f) => ({ ...f, startsAtTime: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                    <input type="time" required value={eventForm.startsAtTime} onChange={(e) => setEventForm((f) => ({ ...f, startsAtTime: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                   </div>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Duration</label>
-                    <select value={eventForm.durationMinutes} onChange={(e) => setEventForm((f) => ({ ...f, durationMinutes: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif" }}>
+                    <select value={eventForm.durationMinutes} onChange={(e) => setEventForm((f) => ({ ...f, durationMinutes: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif" }}>
                       <option value="30">30 min</option><option value="45">45 min</option><option value="60">1 hour</option><option value="90">1.5 hours</option><option value="120">2 hours</option><option value="180">3 hours</option>
                     </select>
                   </div>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Max Capacity</label>
-                    <input type="number" min="1" max="500" value={eventForm.maxCapacity} onChange={(e) => setEventForm((f) => ({ ...f, maxCapacity: e.target.value }))} placeholder="Unlimited" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                    <input type="number" min="1" max="500" value={eventForm.maxCapacity} onChange={(e) => setEventForm((f) => ({ ...f, maxCapacity: e.target.value }))} placeholder="Unlimited" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                   </div>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Venue</label>
-                    <input type="text" value={eventForm.locationName} onChange={(e) => setEventForm((f) => ({ ...f, locationName: e.target.value }))} placeholder="Memorial Hospital Cafeteria" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                    <input type="text" value={eventForm.locationName} onChange={(e) => setEventForm((f) => ({ ...f, locationName: e.target.value }))} placeholder="Memorial Hospital Cafeteria" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                   </div>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>Address</label>
-                    <input type="text" value={eventForm.address} onChange={(e) => setEventForm((f) => ({ ...f, address: e.target.value }))} placeholder="1234 Main St" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                    <input type="text" value={eventForm.address} onChange={(e) => setEventForm((f) => ({ ...f, address: e.target.value }))} placeholder="1234 Main St" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                   </div>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>City</label>
-                    <input type="text" value={eventForm.city} onChange={(e) => setEventForm((f) => ({ ...f, city: e.target.value }))} placeholder="Houston" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                    <input type="text" value={eventForm.city} onChange={(e) => setEventForm((f) => ({ ...f, city: e.target.value }))} placeholder="Houston" style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                   </div>
                   <div>
                     <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#7a8ba8", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.04em" }}>State</label>
-                    <select value={eventForm.state} onChange={(e) => setEventForm((f) => ({ ...f, state: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "'DM Sans', system-ui, sans-serif" }}>
+                    <select value={eventForm.state} onChange={(e) => setEventForm((f) => ({ ...f, state: e.target.value }))} style={{ width: "100%", padding: "10px 14px", borderRadius: "10px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px", fontFamily: "var(--font-body), system-ui, sans-serif" }}>
                       <option value="">Select…</option>
                       {US_STATES.map((s) => <option key={s} value={s}>{s}</option>)}
                     </select>
@@ -4772,7 +4772,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                   </div>
                   {eventForm.visibility === "public" && <p style={{ fontSize: "11px", color: "#3b4963", marginTop: "8px", lineHeight: 1.4 }}>Public events appear for all professionals in your city/state. Make sure the city and state above are filled in.</p>}
                 </div>
-                <button type="submit" disabled={eventSaving} style={{ padding: "12px", borderRadius: "10px", border: "none", background: "#2455ff", color: "white", fontSize: "14px", fontWeight: 700, cursor: eventSaving ? "not-allowed" : "pointer", opacity: eventSaving ? 0.6 : 1, boxShadow: "0 2px 10px rgba(36,85,255,0.18)", fontFamily: "'DM Sans', system-ui, sans-serif" }}>{eventSaving ? "Creating…" : "Create Event"}</button>
+                <button type="submit" disabled={eventSaving} style={{ padding: "12px", borderRadius: "10px", border: "none", background: "#2455ff", color: "white", fontSize: "14px", fontWeight: 700, cursor: eventSaving ? "not-allowed" : "pointer", opacity: eventSaving ? 0.6 : 1, boxShadow: "0 2px 10px rgba(36,85,255,0.18)", fontFamily: "var(--font-body), system-ui, sans-serif" }}>{eventSaving ? "Creating…" : "Create Event"}</button>
               </form>
             </div>
           </div>
@@ -4784,7 +4784,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
             <div style={{ width: "100%", maxWidth: "560px", background: "white", borderRadius: "16px", padding: "28px", boxShadow: "0 20px 60px rgba(0,0,0,0.15)", maxHeight: "92vh", overflowY: "auto" }} onClick={(e) => e.stopPropagation()}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "16px" }}>
                 <div>
-                  <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Invite People</h3>
+                  <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>Invite People</h3>
                   <p style={{ fontSize: "12px", color: "#7a8ba8", marginTop: "4px" }}>{inviteModalEvent.title}</p>
                 </div>
                 <button type="button" onClick={() => !inviteSending && closeInviteModal()} style={{ background: "none", border: "none", fontSize: "22px", cursor: "pointer", color: "#7a8ba8", lineHeight: 1 }}>×</button>
@@ -4818,8 +4818,8 @@ export function RepDashboard({ repId }: { repId?: string }) {
                     <div style={{ fontSize: "11px", fontWeight: 600, color: "#7a8ba8", textTransform: "uppercase", letterSpacing: "0.04em", marginBottom: "8px" }}>Invite by Email</div>
                     {inviteGuestRows.map((row, i) => (
                       <div key={i} style={{ display: "grid", gridTemplateColumns: "1fr 1fr 32px", gap: "8px", marginBottom: "6px" }}>
-                        <input type="text" placeholder="Name" value={row.name} onChange={(e) => { const rows = [...inviteGuestRows]; rows[i] = { ...rows[i], name: e.target.value }; setInviteGuestRows(rows); }} style={{ padding: "8px 12px", borderRadius: "8px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "13px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
-                        <input type="email" placeholder="email@example.com" value={row.email} onChange={(e) => { const rows = [...inviteGuestRows]; rows[i] = { ...rows[i], email: e.target.value }; setInviteGuestRows(rows); }} style={{ padding: "8px 12px", borderRadius: "8px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "13px", fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box" }} />
+                        <input type="text" placeholder="Name" value={row.name} onChange={(e) => { const rows = [...inviteGuestRows]; rows[i] = { ...rows[i], name: e.target.value }; setInviteGuestRows(rows); }} style={{ padding: "8px 12px", borderRadius: "8px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "13px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
+                        <input type="email" placeholder="email@example.com" value={row.email} onChange={(e) => { const rows = [...inviteGuestRows]; rows[i] = { ...rows[i], email: e.target.value }; setInviteGuestRows(rows); }} style={{ padding: "8px 12px", borderRadius: "8px", border: "1px solid rgba(11,18,34,0.08)", fontSize: "13px", fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box" }} />
                         <button type="button" onClick={() => setInviteGuestRows(inviteGuestRows.filter((_, idx) => idx !== i))} style={{ background: "none", border: "none", color: "#7a8ba8", cursor: "pointer", fontSize: "16px" }}>×</button>
                       </div>
                     ))}
@@ -4828,7 +4828,7 @@ export function RepDashboard({ repId }: { repId?: string }) {
                   {(() => {
                     const total = inviteSelectedPros.length + inviteGuestRows.filter((r) => r.email.trim()).length;
                     return (
-                      <button type="button" disabled={inviteSending || total === 0} onClick={handleSendInvites} style={{ width: "100%", padding: "12px", borderRadius: "10px", border: "none", background: "#2455ff", color: "white", fontSize: "14px", fontWeight: 700, cursor: (inviteSending || total === 0) ? "not-allowed" : "pointer", opacity: (inviteSending || total === 0) ? 0.6 : 1, boxShadow: "0 2px 10px rgba(36,85,255,0.18)", fontFamily: "'DM Sans', system-ui, sans-serif" }}>
+                      <button type="button" disabled={inviteSending || total === 0} onClick={handleSendInvites} style={{ width: "100%", padding: "12px", borderRadius: "10px", border: "none", background: "#2455ff", color: "white", fontSize: "14px", fontWeight: 700, cursor: (inviteSending || total === 0) ? "not-allowed" : "pointer", opacity: (inviteSending || total === 0) ? 0.6 : 1, boxShadow: "0 2px 10px rgba(36,85,255,0.18)", fontFamily: "var(--font-body), system-ui, sans-serif" }}>
                         {inviteSending ? "Sending…" : `Send ${total} Invite${total !== 1 ? "s" : ""}`}
                       </button>
                     );

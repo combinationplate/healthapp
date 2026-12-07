@@ -21,8 +21,8 @@ const ds = {
   r: "10px",
   rLg: "16px",
   rXl: "24px",
-  fontBody: "'DM Sans', system-ui, sans-serif",
-  fontDisplay: "'Fraunces', Georgia, serif",
+  fontBody: "var(--font-body), system-ui, sans-serif",
+  fontDisplay: "var(--font-display), Georgia, serif",
 } as const;
 
 /* ── Logo SVG (V3 — glow version) ───────────────────────────── */
@@ -221,7 +221,7 @@ export default function HowItWorksPage() {
   const sectionTitle: React.CSSProperties = {
     fontFamily: ds.fontDisplay,
     fontSize: "clamp(28px, 3.5vw, 42px)",
-    fontWeight: 800,
+    fontWeight: 500,
     letterSpacing: "-0.02em",
     marginTop: "12px",
     color: ds.ink,
@@ -243,7 +243,7 @@ export default function HowItWorksPage() {
         <div style={{ ...container, display: "flex", alignItems: "center", justifyContent: "space-between", height: "64px" }}>
           <a href="/" style={{ display: "flex", alignItems: "center", gap: "10px", textDecoration: "none" }}>
             <PulseLogo size={36} id="hiw-nav" />
-            <span style={{ fontFamily: ds.fontDisplay, fontSize: "26px", fontWeight: 900, color: ds.ink }}>
+            <span style={{ fontFamily: ds.fontDisplay, fontSize: "26px", fontWeight: 500, color: ds.ink }}>
               Pulse
             </span>
           </a>
@@ -326,13 +326,13 @@ export default function HowItWorksPage() {
             style={{
               fontFamily: ds.fontDisplay,
               fontSize: "clamp(36px, 5vw, 60px)",
-              fontWeight: 900,
+              fontWeight: 500,
               lineHeight: 1.1,
               letterSpacing: "-0.03em",
               marginBottom: "16px",
             }}
           >
-            How <em style={{ color: ds.blue, fontStyle: "italic" }}>Pulse</em> Works
+            How <span style={{ color: ds.blue }}>Pulse</span> Works
           </h1>
           <p
             style={{
@@ -714,7 +714,7 @@ export default function HowItWorksPage() {
             style={{
               fontFamily: ds.fontDisplay,
               fontSize: "clamp(28px, 4vw, 44px)",
-              fontWeight: 900,
+              fontWeight: 500,
               letterSpacing: "-0.02em",
               marginBottom: "16px",
             }}

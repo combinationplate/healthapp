@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const S = {
-  wrap: { fontFamily: "'DM Sans',system-ui,sans-serif", color: "#0b1222", background: "#f6f5f0" } as const,
+  wrap: { fontFamily: "var(--font-body),system-ui,sans-serif", color: "#0b1222", background: "#f6f5f0" } as const,
   section: { maxWidth: 860, margin: "0 auto", padding: "0 24px" } as const,
   body: { fontSize: 15, color: "#3b4963", lineHeight: 1.7 } as const,
 };
@@ -62,7 +62,7 @@ export default async function FreeCeDisciplineHub({ params }: Props) {
       <LandingNav />
 
       <header style={{ ...S.section, paddingTop: 48 }}>
-        <h1 style={{ fontFamily: "'Fraunces',Georgia,serif", fontSize: "clamp(28px,5vw,42px)", fontWeight: 900, letterSpacing: "-1px", lineHeight: 1.12, margin: 0 }}>
+        <h1 style={{ fontFamily: "var(--font-display),Georgia,serif", fontSize: "clamp(28px,5vw,42px)", fontWeight: 500, letterSpacing: "-1px", lineHeight: 1.12, margin: 0 }}>
           {label} CE Requirements by State
         </h1>
         <p style={{ ...S.body, fontSize: 17, marginTop: 14 }}>

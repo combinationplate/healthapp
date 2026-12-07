@@ -1,19 +1,40 @@
 import type { Metadata } from "next";
-import { DM_Sans, Fraunces } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import { UtmCapture } from "@/components/analytics/UtmCapture";
 import "./globals.css";
 
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  variable: "--font-dm-sans",
+/*
+ * SITE FONTS — this is the only place fonts are loaded.
+ * Every page, dashboard and Tailwind class reads the two CSS variables set
+ * here (--font-display, --font-body). To change the site's fonts, replace the
+ * files in app/fonts/ and edit these two blocks; nothing else names a font.
+ * (Email HTML in app/api and lib/ is separate: mail clients ignore web fonts.)
+ *
+ * Display: Newsreader. The weight range is deliberately capped at 500–600, so
+ * older headings that still ask for 700–900 (font-black, fontWeight: 800 …)
+ * render at 600 instead of going heavy. Use 500 for large headlines.
+ * Body/UI: Hanken Grotesk, full 100–900 range.
+ */
+const fontDisplay = localFont({
+  src: "./fonts/Newsreader-latin.woff2",
+  weight: "500 600",
+  style: "normal",
+  variable: "--font-display",
   display: "swap",
+  fallback: ["Georgia", "serif"],
+  adjustFontFallback: "Times New Roman",
 });
 
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-fraunces",
+const fontBody = localFont({
+  src: [
+    { path: "./fonts/HankenGrotesk-latin.woff2", weight: "100 900", style: "normal" },
+    { path: "./fonts/HankenGrotesk-latin-italic.woff2", weight: "100 900", style: "italic" },
+  ],
+  variable: "--font-body",
   display: "swap",
+  fallback: ["system-ui", "sans-serif"],
+  adjustFontFallback: "Arial",
 });
 
 export const metadata: Metadata = {
@@ -58,7 +79,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${fraunces.variable}`}>
+    <html lang="en" className={`${fontDisplay.variable} ${fontBody.variable}`}>
       <body className="min-h-screen antialiased">
         {children}
         <script

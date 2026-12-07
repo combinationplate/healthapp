@@ -69,7 +69,7 @@ export default function Toolkit() {
         <p className="section-label text-center text-[13px] font-bold uppercase tracking-[.12em] text-teal">
           How It Works
         </p>
-        <h2 className="section-title mt-3 text-center font-serif text-[clamp(30px,4vw,44px)] font-extrabold tracking-[-.02em]">
+        <h2 className="section-title mt-3 text-center font-serif text-[clamp(30px,4vw,44px)] font-medium tracking-[-.02em]">
           Two Audiences. One Platform.
         </h2>
         <p className="section-sub mx-auto mb-10 max-w-[640px] text-center text-[18px] text-ink-soft">

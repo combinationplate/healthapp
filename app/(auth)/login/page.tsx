@@ -95,11 +95,11 @@ function LoginForm() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-[var(--cream)] px-7 py-12 [background:radial-gradient(ellipse_60%_50%_at_20%_20%,var(--blue-glow),transparent),radial-gradient(ellipse_50%_40%_at_80%_70%,var(--teal-glow),transparent),var(--cream)]">
       <div className="w-full max-w-[460px] rounded-[var(--r-xl)] border border-[var(--border)] bg-white p-11 shadow-[0_12px_40px_rgba(0,0,0,.08)]">
-        <div className="mb-7 flex items-center gap-2.5 font-[family-name:var(--font-fraunces)] text-[30px] font-extrabold text-[var(--ink)]">
+        <div className="mb-7 flex items-center gap-2.5 font-[family-name:var(--font-display)] text-[30px] font-extrabold text-[var(--ink)]">
           <span className="h-3 w-3 rounded-full bg-[var(--blue)]" />
           Pulse
         </div>
-        <h1 className="font-[family-name:var(--font-fraunces)] text-[20px] font-bold text-[var(--ink)]">
+        <h1 className="font-[family-name:var(--font-display)] text-[20px] font-bold text-[var(--ink)]">
           Welcome back
         </h1>
         <p className="mt-1 mb-6 text-[13px] text-[var(--ink-muted)]">

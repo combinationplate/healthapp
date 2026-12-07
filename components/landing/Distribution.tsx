@@ -16,7 +16,7 @@ export default function Distribution() {
             <p className="text-[13px] font-bold uppercase tracking-[.12em] text-blue">
               Distribution Made Easy
             </p>
-            <h2 className="mt-3 font-serif text-[clamp(28px,3.5vw,40px)] font-extrabold leading-tight tracking-[-.02em]">
+            <h2 className="mt-3 font-serif text-[clamp(28px,3.5vw,40px)] font-medium leading-tight tracking-[-.02em]">
               Four Ways to Get a Sponsored CE Into Their Hands
             </h2>
             <p className="mb-7 text-[16px] leading-[1.8] text-ink-soft">

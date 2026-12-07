@@ -7,7 +7,7 @@ export default function FinalCTA() {
   return (
     <section className="bg-white py-[120px] [background:radial-gradient(ellipse_50%_80%_at_30%_50%,rgba(36,85,255,.06),transparent),radial-gradient(ellipse_50%_60%_at_80%_40%,var(--teal-glow),transparent),var(--white)] text-center">
       <Container>
-        <h2 className="font-serif text-[clamp(30px,4.5vw,48px)] font-black tracking-[-.02em]">
+        <h2 className="font-serif text-[clamp(30px,4.5vw,48px)] font-medium tracking-[-.02em]">
           Ready to Get Started?
         </h2>
         <p className="mx-auto mb-12 max-w-[560px] text-[18px] text-ink-soft">

@@ -75,7 +75,7 @@ export function PendingClaim({ role }: { role: string }) {
         background: ok ? "#ecfdf5" : "#fff7ed",
         borderBottom: `1px solid ${ok ? "#99f6e4" : "#fed7aa"}`,
         color: "#0b1222",
-        fontFamily: "'DM Sans', system-ui, sans-serif",
+        fontFamily: "var(--font-body), system-ui, sans-serif",
         fontSize: "14px",
         lineHeight: 1.5,
         padding: "12px 20px",

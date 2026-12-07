@@ -74,10 +74,10 @@ export default function PricingPage() {
           <Container>
             <div className="mx-auto max-w-[760px] text-center">
               <p className="text-[13px] font-bold uppercase tracking-[.12em] text-blue">Pricing</p>
-              <h1 className="mt-3 font-serif text-[clamp(36px,5vw,60px)] font-black leading-[1.08] tracking-[-.03em]">
-                Professionals never pay.
+              <h1 className="mt-3 font-serif text-[clamp(36px,5vw,60px)] font-medium leading-[1.08] tracking-[-.03em] text-balance">
+                Professionals <span className="whitespace-nowrap">never pay.</span>
                 <br />
-                Sales teams pay <em className="italic text-blue">{PRICING.perHour}</em> per CE — only when it&apos;s opened.
+                Sales teams pay <span className="text-blue">{PRICING.perHour}</span> per CE — only when it&apos;s opened.
               </h1>
               <p className="mx-auto mt-6 max-w-[620px] text-[18px] leading-[1.7] text-ink-soft">
                 No platform fee, no per-seat fee, no credit card to sign up. Every rep&apos;s first
@@ -99,7 +99,7 @@ export default function PricingPage() {
           <Container>
             <div className="mx-auto max-w-[780px]">
               <p className="text-center text-[13px] font-bold uppercase tracking-[.12em] text-ink-muted">FAQ</p>
-              <h2 className="mt-3 text-center font-serif text-[clamp(28px,3.5vw,40px)] font-extrabold tracking-[-.02em]">
+              <h2 className="mt-3 text-center font-serif text-[clamp(28px,3.5vw,40px)] font-medium tracking-[-.02em]">
                 Billing Questions
               </h2>
               <div className="mt-10">
@@ -119,7 +119,7 @@ export default function PricingPage() {
 
         <section className="bg-white py-[100px] text-center">
           <Container>
-            <h2 className="font-serif text-[clamp(28px,4vw,44px)] font-black tracking-[-.02em]">
+            <h2 className="font-serif text-[clamp(28px,4vw,44px)] font-medium tracking-[-.02em]">
               Send your first CE on us.
             </h2>
             <p className="mx-auto mb-9 mt-3 max-w-[520px] text-[17px] text-ink-soft">

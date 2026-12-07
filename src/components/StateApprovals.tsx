@@ -73,9 +73,9 @@ export function StateApprovals() {
       {/* Section header */}
       <div style={{ marginBottom: "28px" }}>
         <h2 style={{
-          fontFamily: "'Fraunces', Georgia, serif",
+          fontFamily: "var(--font-display), Georgia, serif",
           fontSize: "clamp(22px, 4vw, 30px)",
-          fontWeight: 800,
+          fontWeight: 500,
           color: "#0b1222",
           margin: "0 0 8px",
         }}>
@@ -101,7 +101,7 @@ export function StateApprovals() {
             background: activeFilter === null ? "#0b1222" : "white",
             color: activeFilter === null ? "white" : "#7a8ba8",
             cursor: "pointer",
-            fontFamily: "'DM Sans', system-ui, sans-serif",
+            fontFamily: "var(--font-body), system-ui, sans-serif",
             transition: "all 0.15s",
           }}
         >
@@ -124,7 +124,7 @@ export function StateApprovals() {
                 background: isActive ? c.activeBg : c.bg,
                 color: isActive ? c.activeText : c.text,
                 cursor: "pointer",
-                fontFamily: "'DM Sans', system-ui, sans-serif",
+                fontFamily: "var(--font-body), system-ui, sans-serif",
                 transition: "all 0.15s",
               }}
             >
@@ -157,7 +157,7 @@ export function StateApprovals() {
             borderRadius: "10px",
             border: "1px solid rgba(11,18,34,0.10)",
             fontSize: "13px",
-            fontFamily: "'DM Sans', system-ui, sans-serif",
+            fontFamily: "var(--font-body), system-ui, sans-serif",
             color: "#0b1222",
             outline: "none",
             background: "white",
@@ -185,7 +185,7 @@ export function StateApprovals() {
             width: "100%",
             borderCollapse: "collapse",
             fontSize: "13px",
-            fontFamily: "'DM Sans', system-ui, sans-serif",
+            fontFamily: "var(--font-body), system-ui, sans-serif",
           }}>
             <thead>
               <tr style={{ background: "#0b1222" }}>

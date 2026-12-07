@@ -8,7 +8,7 @@ export default function ContactPage() {
   return (
     <main className="min-h-screen bg-[var(--cream)] px-6 py-12 text-[var(--ink)]">
       <div className="mx-auto max-w-xl rounded-[var(--r-xl)] border border-[var(--border)] bg-white p-8 shadow-[0_8px_30px_rgba(0,0,0,0.06)]">
-        <h1 className="mb-3 font-[family-name:var(--font-fraunces)] text-2xl font-extrabold">
+        <h1 className="mb-3 font-[family-name:var(--font-display)] text-2xl font-extrabold">
           Have a question?
         </h1>
         <p className="mb-6 text-sm text-[var(--ink-soft)]">

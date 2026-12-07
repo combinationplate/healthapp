@@ -180,7 +180,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
         {/* ── Page header ── */}
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
           <div>
-            <h1 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "26px", fontWeight: 800, color: "#0b1222", letterSpacing: "-0.01em", margin: 0 }}>
+            <h1 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "26px", fontWeight: 500, color: "#0b1222", letterSpacing: "-0.01em", margin: 0 }}>
               Team Dashboard
             </h1>
             <p style={{ marginTop: "4px", fontSize: "13px", color: "#7a8ba8" }}>
@@ -198,7 +198,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                 border: !showBilling ? "1.5px solid #2455ff" : "1px solid rgba(11,18,34,0.08)",
                 background: !showBilling ? "rgba(36,85,255,0.06)" : "white",
                 color: !showBilling ? "#2455ff" : "#3b4963",
-                cursor: "pointer", fontFamily: "'DM Sans', system-ui, sans-serif",
+                cursor: "pointer", fontFamily: "var(--font-body), system-ui, sans-serif",
               }}
             >Team Performance</button>
             <button
@@ -209,7 +209,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                 border: showBilling ? "1.5px solid #2455ff" : "1px solid rgba(11,18,34,0.08)",
                 background: showBilling ? "rgba(36,85,255,0.06)" : "white",
                 color: showBilling ? "#2455ff" : "#3b4963",
-                cursor: "pointer", fontFamily: "'DM Sans', system-ui, sans-serif",
+                cursor: "pointer", fontFamily: "var(--font-body), system-ui, sans-serif",
               }}
             >Billing</button>
           </div>
@@ -260,7 +260,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "6px" }}>
                     <span style={{ fontSize: "24px" }}>👋</span>
                     <h3 style={{
-                      fontFamily: "'Fraunces', Georgia, serif",
+                      fontFamily: "var(--font-display), Georgia, serif",
                       fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0,
                     }}>Welcome to Pulse!</h3>
                   </div>
@@ -331,7 +331,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
               {/* Section header with invite button */}
               <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", justifyContent: "space-between", gap: "16px", borderBottom: "1px solid rgba(11,18,34,0.08)", paddingBottom: "16px", marginBottom: "20px" }}>
                 <div>
-                  <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: 0 }}>
+                  <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: 0 }}>
                     Rep Performance
                   </h2>
                   <p style={{ marginTop: "3px", fontSize: "12px", color: "#7a8ba8" }}>
@@ -354,7 +354,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                       cursor: inviteLoading ? "not-allowed" : "pointer",
                       opacity: inviteLoading ? 0.6 : 1,
                       boxShadow: "0 2px 10px rgba(36,85,255,0.18)",
-                      fontFamily: "'DM Sans', system-ui, sans-serif",
+                      fontFamily: "var(--font-body), system-ui, sans-serif",
                       transition: "background 0.2s, transform 0.15s",
                     }}
                   >
@@ -378,7 +378,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                           width: "240px",
                           background: "#f6f5f0",
                           color: "#3b4963",
-                          fontFamily: "'DM Sans', system-ui, sans-serif",
+                          fontFamily: "var(--font-body), system-ui, sans-serif",
                         }}
                       />
                       <button
@@ -398,7 +398,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                           fontWeight: 600,
                           whiteSpace: "nowrap",
                           color: inviteCopied ? "#0d9488" : "#3b4963",
-                          fontFamily: "'DM Sans', system-ui, sans-serif",
+                          fontFamily: "var(--font-body), system-ui, sans-serif",
                           transition: "color 0.15s",
                         }}
                       >
@@ -538,7 +538,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
             {!loading && reps.length === 0 && emailPreview && (
               <SectionCard>
                 <div style={{ borderBottom: "1px solid rgba(11,18,34,0.08)", paddingBottom: "16px", marginBottom: "16px" }}>
-                  <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: 0 }}>
+                  <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: 0 }}>
                     What your reps will send
                   </h2>
                   <p style={{ marginTop: "3px", fontSize: "12px", color: "#7a8ba8" }}>
@@ -599,7 +599,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
             }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "20px" }}>
                 <div>
-                  <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>
+                  <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "18px", fontWeight: 800, color: "#0b1222", margin: 0 }}>
                     {usage
                       ? new Date(usage.periodStart).toLocaleDateString("en-US", { month: "long", year: "numeric" })
                       : "Current Period"}
@@ -615,13 +615,13 @@ export function ManagerDashboard({ userName, managerId }: Props) {
               ) : usage ? (
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
                   <div style={{ background: "#f6f5f0", borderRadius: "12px", padding: "20px", textAlign: "center" }}>
-                    <div style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "36px", fontWeight: 900, color: "#0b1222" }}>
+                    <div style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "36px", fontWeight: 500, color: "#0b1222" }}>
                       {usage.ceCount}
                     </div>
                     <div style={{ fontSize: "13px", color: "#7a8ba8", marginTop: "4px" }}>CEs redeemed</div>
                   </div>
                   <div style={{ background: "#f6f5f0", borderRadius: "12px", padding: "20px", textAlign: "center" }}>
-                    <div style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "36px", fontWeight: 900, color: "#0b1222" }}>
+                    <div style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "36px", fontWeight: 500, color: "#0b1222" }}>
                       ${(usage.totalCents / 100).toFixed(2)}
                     </div>
                     <div style={{ fontSize: "13px", color: "#7a8ba8", marginTop: "4px" }}>Estimated cost</div>
@@ -637,7 +637,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                 borderRadius: "16px", border: "1px solid rgba(11,18,34,0.08)",
                 background: "white", padding: "24px", boxShadow: "0 1px 3px rgba(0,0,0,0.04)",
               }}>
-                <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: "0 0 16px" }}>
+                <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: "0 0 16px" }}>
                   Usage Breakdown
                 </h3>
                 <div style={{ overflowX: "auto" }}>
@@ -679,7 +679,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
               borderRadius: "16px", border: "1px solid rgba(11,18,34,0.08)",
               background: "white", padding: "24px", boxShadow: "0 1px 3px rgba(0,0,0,0.04)",
             }}>
-              <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: "0 0 16px" }}>
+              <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: "0 0 16px" }}>
                 Past Invoices
               </h3>
               {invoicesLoading ? (
@@ -759,7 +759,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
               borderRadius: "16px", border: "1px solid rgba(11,18,34,0.08)",
               background: "white", padding: "24px", boxShadow: "0 1px 3px rgba(0,0,0,0.04)",
             }}>
-              <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: "0 0 16px" }}>
+              <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "16px", fontWeight: 800, color: "#0b1222", margin: "0 0 16px" }}>
                 Billing Settings
               </h3>
               {billingLoading ? (
@@ -782,7 +782,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                             border: setupForm.billingType === t ? "1.5px solid #2455ff" : "1px solid rgba(11,18,34,0.08)",
                             background: setupForm.billingType === t ? "rgba(36,85,255,0.04)" : "white",
                             color: setupForm.billingType === t ? "#2455ff" : "#3b4963",
-                            cursor: "pointer", fontFamily: "'DM Sans', system-ui, sans-serif",
+                            cursor: "pointer", fontFamily: "var(--font-body), system-ui, sans-serif",
                           }}
                         >
                           {t === "org" ? "My Company" : "My Reps, Individually"}
@@ -811,7 +811,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                       style={{
                         width: "100%", padding: "10px 14px", borderRadius: "10px",
                         border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px",
-                        fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box",
+                        fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box",
                       }}
                     />
                   </div>
@@ -831,7 +831,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                         style={{
                           width: "100%", padding: "10px 14px", borderRadius: "10px",
                           border: "1px solid rgba(11,18,34,0.08)", fontSize: "14px",
-                          fontFamily: "'DM Sans', system-ui, sans-serif", boxSizing: "border-box",
+                          fontFamily: "var(--font-body), system-ui, sans-serif", boxSizing: "border-box",
                         }}
                       />
                     </div>
@@ -846,7 +846,7 @@ export function ManagerDashboard({ userName, managerId }: Props) {
                       cursor: setupSaving ? "not-allowed" : "pointer",
                       opacity: setupSaving ? 0.6 : 1,
                       boxShadow: "0 2px 10px rgba(36,85,255,0.18)",
-                      fontFamily: "'DM Sans', system-ui, sans-serif",
+                      fontFamily: "var(--font-body), system-ui, sans-serif",
                     }}
                   >
                     {setupSaving ? "Saving…" : billingSettings ? "Update Billing" : "Set Up Billing"}

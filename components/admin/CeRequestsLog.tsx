@@ -121,7 +121,7 @@ export function CeRequestsLog({ rows }: { rows: CeRequestRow[] }) {
         </span>
         <span
           style={{
-            fontFamily: "'Fraunces', Georgia, serif",
+            fontFamily: "var(--font-display), Georgia, serif",
             fontSize: "18px",
             fontWeight: 800,
             color: "#0b1222",

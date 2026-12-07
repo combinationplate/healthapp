@@ -55,9 +55,9 @@ export default function BlogPage() {
 
         <h1
           style={{
-            fontFamily: "'Fraunces', serif",
+            fontFamily: "var(--font-display), serif",
             fontSize: "clamp(36px, 5vw, 48px)",
-            fontWeight: 800,
+            fontWeight: 500,
             lineHeight: 1.1,
             margin: "0 0 16px",
             color: "var(--ink, #0b1222)",
@@ -137,7 +137,7 @@ export default function BlogPage() {
 
                   <h2
                     style={{
-                      fontFamily: "'Fraunces', serif",
+                      fontFamily: "var(--font-display), serif",
                       fontSize: i === 0 ? 28 : 22,
                       fontWeight: 700,
                       lineHeight: 1.3,
@@ -201,7 +201,7 @@ export default function BlogPage() {
         >
           <h2
             style={{
-              fontFamily: "'Fraunces', serif",
+              fontFamily: "var(--font-display), serif",
               fontSize: 24,
               fontWeight: 700,
               margin: "0 0 12px",

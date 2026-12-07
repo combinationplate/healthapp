@@ -78,7 +78,7 @@ export default function LandingNav() {
             </svg>
             <span
               style={{
-                fontFamily: "'Fraunces', Georgia, serif",
+                fontFamily: "var(--font-display), Georgia, serif",
                 fontSize: "24px",
                 fontWeight: 900,
                 color: "#0b1222",

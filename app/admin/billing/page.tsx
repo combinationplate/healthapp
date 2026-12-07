@@ -176,7 +176,7 @@ export default async function AdminBillingPage() {
       style={{
         minHeight: "100vh",
         background: "#f6f5f0",
-        fontFamily: "'DM Sans', system-ui, sans-serif",
+        fontFamily: "var(--font-body), system-ui, sans-serif",
       }}
     >
       <div style={{ background: "#0b1222", padding: "20px 24px" }}>
@@ -210,7 +210,7 @@ export default async function AdminBillingPage() {
             </svg>
             <span
               style={{
-                fontFamily: "'Fraunces', Georgia, serif",
+                fontFamily: "var(--font-display), Georgia, serif",
                 fontSize: "20px",
                 fontWeight: 900,
                 color: "#fff",
@@ -237,9 +237,9 @@ export default async function AdminBillingPage() {
       >
         <h1
           style={{
-            fontFamily: "'Fraunces', Georgia, serif",
+            fontFamily: "var(--font-display), Georgia, serif",
             fontSize: "28px",
-            fontWeight: 800,
+            fontWeight: 500,
             color: "#0b1222",
             marginBottom: "24px",
           }}
@@ -336,7 +336,7 @@ export default async function AdminBillingPage() {
 
         <h2
           style={{
-            fontFamily: "'Fraunces', Georgia, serif",
+            fontFamily: "var(--font-display), Georgia, serif",
             fontSize: "18px",
             fontWeight: 800,
             color: "#0b1222",
@@ -452,7 +452,7 @@ export default async function AdminBillingPage() {
 
         <h2
           style={{
-            fontFamily: "'Fraunces', Georgia, serif",
+            fontFamily: "var(--font-display), Georgia, serif",
             fontSize: "18px",
             fontWeight: 800,
             color: "#0b1222",

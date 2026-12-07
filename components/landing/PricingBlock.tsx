@@ -83,7 +83,7 @@ export default function PricingBlock({
         {showHeading && (
           <div className="mx-auto mb-12 max-w-[640px] text-center">
             <p className="text-[13px] font-bold uppercase tracking-[.12em] text-teal">Pricing</p>
-            <h2 className="mt-3 font-serif text-[clamp(30px,4vw,44px)] font-extrabold tracking-[-.02em]">
+            <h2 className="mt-3 font-serif text-[clamp(30px,4vw,44px)] font-medium tracking-[-.02em]">
               Simple Pricing. No Surprises.
             </h2>
             <p className="mt-4 text-[17px] leading-[1.7] text-ink-soft">
@@ -99,7 +99,7 @@ export default function PricingBlock({
             {tiles.map((t) => (
               <div key={t.label} className={`rounded-[var(--r-lg)] p-6 ${toneClasses[t.tone].box}`}>
                 <div className="text-[12px] font-bold uppercase tracking-[.06em] text-ink-muted">{t.label}</div>
-                <div className={`mt-2 font-serif text-[40px] font-black leading-none ${toneClasses[t.tone].price}`}>
+                <div className={`mt-2 font-serif text-[40px] font-medium leading-none ${toneClasses[t.tone].price}`}>
                   {t.price}
                 </div>
                 <div className="mt-2 text-[13px] leading-[1.55] text-ink-soft">{t.sub}</div>

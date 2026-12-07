@@ -130,9 +130,9 @@ export default async function BlogPostPage({ params }: Props) {
 
           <h1
             style={{
-              fontFamily: "'Fraunces', serif",
+              fontFamily: "var(--font-display), serif",
               fontSize: "clamp(32px, 5vw, 44px)",
-              fontWeight: 800,
+              fontWeight: 500,
               lineHeight: 1.15,
               margin: "0 0 16px",
             }}
@@ -217,7 +217,7 @@ export default async function BlogPostPage({ params }: Props) {
           >
             <h2
               style={{
-                fontFamily: "'Fraunces', serif",
+                fontFamily: "var(--font-display), serif",
                 fontSize: 24,
                 fontWeight: 700,
                 margin: "0 0 12px",

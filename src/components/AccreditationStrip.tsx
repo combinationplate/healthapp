@@ -43,7 +43,7 @@ function BadgePill({ label, full, color, bg, size = "md" }: BadgePillProps) {
           fontWeight: 800,
           color,
           letterSpacing: "0.03em",
-          fontFamily: "'DM Sans', system-ui, sans-serif",
+          fontFamily: "var(--font-body), system-ui, sans-serif",
         }}
       >
         {label}
@@ -53,7 +53,7 @@ function BadgePill({ label, full, color, bg, size = "md" }: BadgePillProps) {
           fontSize: size === "sm" ? "10px" : "11px",
           fontWeight: 600,
           color: "#3b4963",
-          fontFamily: "'DM Sans', system-ui, sans-serif",
+          fontFamily: "var(--font-body), system-ui, sans-serif",
         }}
       >
         {full}
@@ -110,7 +110,7 @@ export function AccreditationStrip() {
               letterSpacing: "0.12em",
               textTransform: "uppercase",
               color: "#7a8ba8",
-              fontFamily: "'DM Sans', system-ui, sans-serif",
+              fontFamily: "var(--font-body), system-ui, sans-serif",
             }}
           >
             CE Credits Recognized By
@@ -147,7 +147,7 @@ export function AccreditationStrip() {
             color: "#7a8ba8",
             margin: 0,
             lineHeight: 1.6,
-            fontFamily: "'DM Sans', system-ui, sans-serif",
+            fontFamily: "var(--font-body), system-ui, sans-serif",
           }}
         >
           Nationally accredited for nursing (ANCC) and social work (ASWB ACE), accepted for case management via ACMA–CCMC reciprocity, and Texas-approved for PT, OT &amp; SLP with reciprocity in many other states.{" "}
@@ -186,7 +186,7 @@ export function AccreditationInline() {
           fontSize: "11px",
           color: "#7a8ba8",
           fontWeight: 600,
-          fontFamily: "'DM Sans', system-ui, sans-serif",
+          fontFamily: "var(--font-body), system-ui, sans-serif",
           whiteSpace: "nowrap",
         }}
       >
@@ -203,7 +203,7 @@ export function AccreditationInline() {
           fontWeight: 600,
           textDecoration: "none",
           whiteSpace: "nowrap",
-          fontFamily: "'DM Sans', system-ui, sans-serif",
+          fontFamily: "var(--font-body), system-ui, sans-serif",
         }}
       >
         Full list →

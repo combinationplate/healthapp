@@ -13,18 +13,18 @@ import {
 
 // Plain CSS string (same pattern as DisciplineLanding) — avoids Tailwind purge issues.
 const CSS = `
-.isv-wrap{font-family:'DM Sans',system-ui,sans-serif;color:#0b1222;background:#f6f5f0}
+.isv-wrap{font-family:var(--font-body),system-ui,sans-serif;color:#0b1222;background:#f6f5f0}
 .isv-hero{max-width:900px;margin:0 auto;padding:56px 24px 8px}
 .isv-crumb{font-size:13px;font-weight:700;color:#7a8ba8;margin:0 0 14px}
 .isv-crumb a{color:#2455ff;text-decoration:none}
-.isv-hero h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(30px,5vw,44px);font-weight:900;letter-spacing:-1px;line-height:1.12;margin:0}
+.isv-hero h1{font-family:var(--font-display),Georgia,serif;font-size:clamp(30px,5vw,44px);font-weight:500;letter-spacing:-1px;line-height:1.12;margin:0}
 .isv-sub{font-size:18px;color:#3b4963;line-height:1.55;margin:14px 0 0;font-weight:600}
 .isv-lead{font-size:16px;color:#3b4963;line-height:1.7;margin:16px 0 0}
 .isv-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
 .isv-btn-primary{display:inline-block;background:#2455ff;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:10px}
 .isv-btn-secondary{display:inline-block;background:#fff;color:#0b1222;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:10px;border:1px solid rgba(11,18,34,0.14)}
 .isv-section{max-width:900px;margin:46px auto;padding:0 24px}
-.isv-section h2{font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:800;letter-spacing:-0.5px;margin:0 0 6px}
+.isv-section h2{font-family:var(--font-display),Georgia,serif;font-size:26px;font-weight:500;letter-spacing:-0.5px;margin:0 0 6px}
 .isv-blurb{font-size:15px;color:#3b4963;line-height:1.6;margin:4px 0 0}
 .isv-topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:18px}
 .isv-topic{background:#fff;border:1px solid rgba(11,18,34,0.08);border-radius:12px;padding:16px 18px}
@@ -49,7 +49,7 @@ const CSS = `
 .isv-faq h3{font-size:17px;font-weight:700;margin:22px 0 0}
 .isv-faq p{font-size:15px;color:#3b4963;line-height:1.7;margin:8px 0 0}
 .isv-final{background:linear-gradient(135deg,#1d44d8,#2455ff);color:#fff;padding:48px 24px;text-align:center;margin-top:52px}
-.isv-final h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(24px,4vw,30px);font-weight:800;margin:0}
+.isv-final h2{font-family:var(--font-display),Georgia,serif;font-size:clamp(24px,4vw,30px);font-weight:500;margin:0}
 .isv-final p{font-size:16px;opacity:0.95;margin:12px auto 0;max-width:580px;line-height:1.55}
 .isv-final a{display:inline-block;margin-top:22px;background:#fff;color:#1d44d8;text-decoration:none;font-weight:700;font-size:15px;padding:13px 28px;border-radius:10px}
 .isv-trust{max-width:900px;margin:26px auto;padding:0 24px 44px;color:#7a8ba8;font-size:13px;line-height:1.65;text-align:center}

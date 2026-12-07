@@ -6,9 +6,9 @@ import { LANDINGS, type LandingConfig } from "@/lib/seo/landing";
 import { cleanCourseName, type SeoCourse } from "@/lib/seo/courses";
 
 const CSS = `
-.seo-wrap{font-family:'DM Sans',system-ui,sans-serif;color:#0b1222;background:#f6f5f0}
+.seo-wrap{font-family:var(--font-body),system-ui,sans-serif;color:#0b1222;background:#f6f5f0}
 .seo-hero{max-width:900px;margin:0 auto;padding:56px 24px 8px}
-.seo-hero h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(30px,5vw,44px);font-weight:900;letter-spacing:-1px;line-height:1.12;margin:0}
+.seo-hero h1{font-family:var(--font-display),Georgia,serif;font-size:clamp(30px,5vw,44px);font-weight:500;letter-spacing:-1px;line-height:1.12;margin:0}
 .seo-sub{font-size:18px;color:#3b4963;line-height:1.55;margin:14px 0 0;font-weight:600}
 .seo-lead{font-size:16px;color:#3b4963;line-height:1.7;margin:16px 0 0}
 .seo-note{font-size:14px;color:#3b4963;line-height:1.6;margin:18px 0 0;padding:12px 16px;background:#fff;border:1px solid rgba(11,18,34,0.08);border-left:3px solid #e8604c;border-radius:8px}
@@ -16,7 +16,7 @@ const CSS = `
 .seo-btn-primary{display:inline-block;background:#2455ff;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:10px}
 .seo-btn-secondary{display:inline-block;background:#fff;color:#0b1222;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:10px;border:1px solid rgba(11,18,34,0.14)}
 .seo-section{max-width:900px;margin:46px auto;padding:0 24px}
-.seo-section h2{font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:800;letter-spacing:-0.5px;margin:0 0 6px}
+.seo-section h2{font-family:var(--font-display),Georgia,serif;font-size:26px;font-weight:500;letter-spacing:-0.5px;margin:0 0 6px}
 .seo-section p.seo-body{font-size:15px;color:#3b4963;line-height:1.7;margin:10px 0 0}
 .seo-courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:20px}
 .seo-course{background:#fff;border:1px solid rgba(11,18,34,0.08);border-radius:12px;padding:16px}
@@ -30,7 +30,7 @@ const CSS = `
 .seo-cross{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
 .seo-cross a{display:inline-block;background:#fff;border:1px solid rgba(11,18,34,0.08);border-radius:10px;padding:12px 18px;font-weight:700;font-size:14px;color:#2455ff;text-decoration:none}
 .seo-finalcta{background:linear-gradient(135deg,#0f766e,#0d9488);color:#fff;padding:48px 24px;text-align:center;margin-top:52px}
-.seo-finalcta h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(24px,4vw,30px);font-weight:800;margin:0}
+.seo-finalcta h2{font-family:var(--font-display),Georgia,serif;font-size:clamp(24px,4vw,30px);font-weight:500;margin:0}
 .seo-finalcta p{font-size:16px;opacity:0.95;margin:12px auto 0;max-width:560px;line-height:1.55}
 .seo-finalcta a{display:inline-block;margin-top:22px;background:#fff;color:#0f766e;text-decoration:none;font-weight:700;font-size:15px;padding:13px 28px;border-radius:10px}
 .seo-trust{max-width:900px;margin:26px auto;padding:0 24px 44px;color:#7a8ba8;font-size:13px;line-height:1.65;text-align:center}

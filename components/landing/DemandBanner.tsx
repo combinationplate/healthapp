@@ -12,9 +12,9 @@ export default function DemandBanner() {
       <div style={{ maxWidth: 1060, margin: "0 auto", textAlign: "center" }}>
         <h2
           style={{
-            fontFamily: "'Fraunces', Georgia, serif",
+            fontFamily: "var(--font-display), Georgia, serif",
             fontSize: "clamp(24px,4vw,32px)",
-            fontWeight: 800,
+            fontWeight: 500,
             letterSpacing: "-0.5px",
             margin: 0,
           }}

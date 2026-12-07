@@ -9,7 +9,7 @@ const inputStyle: React.CSSProperties = {
   borderRadius: 10,
   border: "1.5px solid rgba(11,18,34,0.12)",
   fontSize: 15,
-  fontFamily: "'DM Sans', system-ui, sans-serif",
+  fontFamily: "var(--font-body), system-ui, sans-serif",
   color: "#0b1222",
   outline: "none",
 };
@@ -106,7 +106,7 @@ export default function StartButton({
           color: "#ffffff",
           fontSize: 17,
           fontWeight: 700,
-          fontFamily: "'DM Sans', system-ui, sans-serif",
+          fontFamily: "var(--font-body), system-ui, sans-serif",
           cursor: loading ? "wait" : "pointer",
           transition: "background 150ms ease",
         }}

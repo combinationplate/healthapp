@@ -32,9 +32,9 @@ export const metadata: Metadata = {
 };
 
 const CSS = `
-.pd-wrap{font-family:'DM Sans',system-ui,sans-serif;color:#0b1222;background:#f6f5f0;min-height:100vh}
+.pd-wrap{font-family:var(--font-body),system-ui,sans-serif;color:#0b1222;background:#f6f5f0;min-height:100vh}
 .pd-hero{max-width:1060px;margin:0 auto;padding:56px 24px 8px;text-align:center}
-.pd-hero h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(30px,5vw,46px);font-weight:900;letter-spacing:-1px;line-height:1.12;margin:0}
+.pd-hero h1{font-family:var(--font-display),Georgia,serif;font-size:clamp(30px,5vw,46px);font-weight:500;letter-spacing:-1px;line-height:1.12;margin:0}
 .pd-hero h1 em{color:#0d9488;font-style:normal}
 .pd-hero p{margin:16px auto 0;font-size:17px;color:#3b4963;max-width:660px;line-height:1.6}
 .pd-hoursline{margin-top:14px;font-size:13px;color:#7a8ba8}
@@ -52,7 +52,7 @@ const CSS = `
 .pd-legend .sw{display:inline-block;width:12px;height:12px;border-radius:50%;background:#0d9488;margin-right:6px;vertical-align:-1px}
 .pd-mapnote{text-align:center;color:#7a8ba8;font-size:14px;padding:14px 8px 4px;line-height:1.5}
 .pd-section{max-width:1060px;margin:46px auto;padding:0 24px}
-.pd-section h2{font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:800;letter-spacing:-0.5px;margin:0}
+.pd-section h2{font-family:var(--font-display),Georgia,serif;font-size:26px;font-weight:500;letter-spacing:-0.5px;margin:0}
 .pd-section .sub{color:#7a8ba8;font-size:14px;margin-top:6px;line-height:1.5}
 .demand-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(244px,1fr));gap:14px;margin-top:22px}
 .demand-card{background:#fff;border:1px solid rgba(11,18,34,0.08);border-radius:16px;padding:18px;display:flex;flex-direction:column;box-shadow:0 1px 3px rgba(11,18,34,0.04)}
@@ -74,7 +74,7 @@ const CSS = `
 .pd-how{background:#fff;border-top:1px solid rgba(11,18,34,0.08);border-bottom:1px solid rgba(11,18,34,0.08);padding:44px 24px;margin-top:56px}
 .pd-how-inner{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .pd-step .k{font-size:12px;font-weight:800;letter-spacing:0.08em;color:#2455ff}
-.pd-step h3{font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:800;margin:8px 0 0}
+.pd-step h3{font-family:var(--font-display),Georgia,serif;font-size:18px;font-weight:800;margin:8px 0 0}
 .pd-step p{font-size:14px;color:#3b4963;margin-top:8px;line-height:1.55}
 .pd-trust{max-width:1060px;margin:32px auto;padding:0 24px 40px;text-align:center;color:#7a8ba8;font-size:13px;line-height:1.65}
 @media(max-width:720px){.pd-how-inner{grid-template-columns:1fr}}

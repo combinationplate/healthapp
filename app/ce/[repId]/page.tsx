@@ -34,8 +34,8 @@ const ds = {
   border: "rgba(11,18,34,0.08)",
   r: "10px",
   rLg: "16px",
-  fontBody: "'DM Sans', system-ui, sans-serif",
-  fontDisplay: "'Fraunces', Georgia, serif",
+  fontBody: "var(--font-body), system-ui, sans-serif",
+  fontDisplay: "var(--font-display), Georgia, serif",
   shadow: "0 4px 24px rgba(0,0,0,0.06)",
 } as const;
 
@@ -181,7 +181,7 @@ export default function CELandingPage() {
           <h1 style={{
             fontFamily: ds.fontDisplay,
             fontSize: "28px",
-            fontWeight: 800,
+            fontWeight: 500,
             color: ds.ink,
             marginBottom: "10px",
             letterSpacing: "-0.01em",
@@ -323,7 +323,7 @@ export default function CELandingPage() {
           <h1 style={{
             fontFamily: ds.fontDisplay,
             fontSize: "26px",
-            fontWeight: 800,
+            fontWeight: 500,
             color: ds.ink,
             marginBottom: "8px",
             letterSpacing: "-0.01em",

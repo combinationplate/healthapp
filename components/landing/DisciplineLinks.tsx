@@ -13,7 +13,7 @@ export default function DisciplineLinks() {
   return (
     <section style={{ background: "#f6f5f0", padding: "44px 24px", borderTop: "1px solid rgba(11,18,34,0.08)" }}>
       <div style={{ maxWidth: 1000, margin: "0 auto", textAlign: "center" }}>
-        <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: 24, fontWeight: 800, color: "#0b1222", margin: 0 }}>
+        <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: 24, fontWeight: 800, color: "#0b1222", margin: 0 }}>
           Free CE by profession
         </h2>
         <p style={{ fontSize: 15, color: "#3b4963", margin: "8px auto 0", maxWidth: 560, lineHeight: 1.55 }}>
