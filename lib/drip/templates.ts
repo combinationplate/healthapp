@@ -32,9 +32,15 @@ export type PilotInviteData = {
   unsubscribeUrl: string;
 };
 
+export type RepAskData = {
+  /** The person's own link to the two-question form (lib/rep-ask/core.ts). */
+  formUrl: string;
+  unsubscribeUrl: string;
+};
+
 export function getEmailHtml(
   template: string,
-  data: { name?: string; email?: string; pilot?: PilotInviteData }
+  data: { name?: string; email?: string; pilot?: PilotInviteData; repAsk?: RepAskData }
 ): string {
   const firstName = data.name?.split(/\s+/)[0] || "there";
 
@@ -298,6 +304,37 @@ export function getEmailHtml(
         </p>
       `,
         `<br/>You are getting this because you have a Pulse account as a social worker. <a href="${pilot.unsubscribeUrl}" style="color:#7a8ba8;">Unsubscribe from offers like this</a>`
+      );
+    }
+
+    // Two questions for a course (lib/rep-ask/invites.ts). Goes to professionals
+    // whose request no rep has picked up yet; one per person, ever.
+    case "rep-ask": {
+      const ask = data.repAsk;
+      if (!ask) return "";
+      return wrap(
+        `
+        <p style="font-size:15px;color:#3b4963;line-height:1.7;">Hi ${esc(firstName)},</p>
+        <p style="font-size:15px;color:#3b4963;line-height:1.7;">
+          You asked for a sponsored continuing education course on Pulse, and no rep has picked it
+          up yet. That is on us, not you. We need more reps on Pulse.
+        </p>
+        <p style="font-size:15px;color:#3b4963;line-height:1.7;">
+          You can help with that, and we will send you a free course today for doing it.
+          Two questions, about a minute:
+        </p>
+        <ol style="font-size:15px;color:#3b4963;line-height:1.8;padding-left:20px;">
+          <li>Which companies' reps visit your facility?</li>
+          <li>Would your department take a continuing education lunch?</li>
+        </ol>
+        ${btn("Answer and pick my course →", ask.formUrl, "#0d9488")}
+        <p style="font-size:14px;color:#3b4963;line-height:1.7;margin-top:16px;">
+          We never give a rep or a company your name or your facility's name. We use the answers
+          to find sponsors near you, and your request stays open either way.
+        </p>
+        <p style="font-size:15px;color:#3b4963;line-height:1.7;margin-bottom:0;">Zach<br/>Pulse</p>
+      `,
+        `<br/>You are getting this because you asked for a sponsored course on Pulse. <a href="${ask.unsubscribeUrl}" style="color:#7a8ba8;">Unsubscribe from offers like this</a>`
       );
     }
 

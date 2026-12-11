@@ -2,6 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import { createClient as createServiceClient } from "@supabase/supabase-js";
 import { redirect } from "next/navigation";
 import { CeRequestsLog } from "@/components/admin/CeRequestsLog";
+import { RepAskLog, type RepAskRow } from "@/components/admin/RepAskLog";
 
 const ADMIN_EMAILS = ["ztaylor120@gmail.com", "hello@hiscornerstone.com"];
 
@@ -128,6 +129,56 @@ export default async function AdminBillingPage() {
         : r.invited_rep_email
         ? `Invited: ${r.invited_rep_email}`
         : "Unassigned",
+    };
+  });
+
+  // Two questions for a course (lib/rep-ask). If the table is not there yet
+  // (migration not run) the query errors and the section shows as empty.
+  const { data: repAskData } = await admin
+    .from("rep_ask_answers")
+    .select(
+      "id, created_at, user_id, companies, no_reps_visit, lunch, headcount, course_name, ce_send_id, send_error, source",
+    )
+    .order("created_at", { ascending: false })
+    .limit(1000);
+  const repAskUserIds = [...new Set((repAskData ?? []).map((r) => r.user_id as string))];
+  const repAskProfiles: {
+    id: string;
+    full_name: string | null;
+    email: string | null;
+    discipline: string | null;
+    facility: string | null;
+    city: string | null;
+    state: string | null;
+  }[] = [];
+  // In batches: a long id list does not fit in one request.
+  for (let i = 0; i < repAskUserIds.length; i += 100) {
+    const { data } = await admin
+      .from("profiles")
+      .select("id, full_name, email, discipline, facility, city, state")
+      .in("id", repAskUserIds.slice(i, i + 100));
+    repAskProfiles.push(...(data ?? []));
+  }
+  const repAskProfileMap = new Map(repAskProfiles.map((p) => [p.id, p]));
+  const repAskRows: RepAskRow[] = (repAskData ?? []).map((r) => {
+    const prof = repAskProfileMap.get(r.user_id as string);
+    return {
+      id: r.id as string,
+      created_at: r.created_at as string,
+      name: prof?.full_name || "Unknown",
+      email: prof?.email || emailMap.get(r.user_id as string) || "",
+      discipline: prof?.discipline || "",
+      facility: prof?.facility || "",
+      city: prof?.city || "",
+      state: prof?.state || "",
+      companies: (r.companies as string[] | null) ?? [],
+      no_reps_visit: r.no_reps_visit === true,
+      lunch: (r.lunch as string) ?? "",
+      headcount: (r.headcount as number | null) ?? null,
+      course_name: (r.course_name as string | null) ?? "",
+      course_sent: Boolean(r.ce_send_id) && !r.send_error,
+      send_error: (r.send_error as string | null) ?? "",
+      source: (r.source as string) ?? "",
     };
   });
 
@@ -333,6 +384,8 @@ export default async function AdminBillingPage() {
 
         {/* Heading lives inside the component so it doubles as the collapse toggle */}
         <CeRequestsLog rows={requestRows} />
+
+        <RepAskLog rows={repAskRows} />
 
         <h2
           style={{

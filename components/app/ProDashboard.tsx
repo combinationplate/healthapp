@@ -82,6 +82,20 @@ const [networkLoading, setNetworkLoading] = useState(true);
   const [proEventsLoading, setProEventsLoading] = useState(true);
   const [rsvpSaving, setRsvpSaving] = useState<string | null>(null);
 
+  // Two questions for a course (lib/rep-ask). The API answers show:false
+  // unless this professional has not answered yet, so the card just hides.
+  const [repAskUrl, setRepAskUrl] = useState<string | null>(null);
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/rep-ask", { credentials: "include" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!cancelled && d?.show && typeof d.url === "string") setRepAskUrl(d.url);
+      })
+      .catch(() => {});
+    return () => { cancelled = true; };
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
     setMyCoursesLoading(true);
@@ -253,6 +267,16 @@ const [networkLoading, setNetworkLoading] = useState(true);
           <h1 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '26px', fontWeight: 500, color: '#0b1222', letterSpacing: '-0.01em', margin: 0 }}>Welcome, {welcomeName}</h1>
           <p style={{ marginTop: '4px', fontSize: '13px', color: '#7a8ba8' }}>View your CE courses and network</p>
         </div>
+
+        {repAskUrl && (
+          <div style={{ borderRadius: '16px', background: '#f0fdfa', border: '1px solid rgba(13,148,136,0.25)', padding: '18px 20px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '12px' }}>
+            <div style={{ flex: '1 1 260px', minWidth: 0 }}>
+              <div style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: '18px', fontWeight: 500, color: '#0b1222' }}>Answer two questions, get a course today</div>
+              <p style={{ margin: '4px 0 0', fontSize: '13px', lineHeight: 1.5, color: '#3b4963' }}>Tell us which companies&rsquo; reps visit your facility and whether your department would take a continuing education lunch. It takes a minute, and we send you a free course for it.</p>
+            </div>
+            <a href={repAskUrl} style={{ display: 'inline-block', background: '#0d9488', color: '#ffffff', fontWeight: 700, fontSize: '14px', padding: '10px 18px', borderRadius: '10px', textDecoration: 'none', whiteSpace: 'nowrap' }}>Answer and pick my course</a>
+          </div>
+        )}
 
         <div style={{ borderRadius: '16px', background: '#ffffff', border: '1px solid rgba(11,18,34,0.08)', padding: '20px', boxShadow: '0 1px 3px rgba(0,0,0,0.04)' }}>
           <StatsGrid>

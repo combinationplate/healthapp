@@ -4,12 +4,14 @@ import { Resend } from "resend";
 import { SEQUENCES } from "@/lib/drip/sequences";
 import { getEmailHtml } from "@/lib/drip/templates";
 import { runPilotInvites } from "@/lib/pilot/invites";
+import { runRepAskInvites } from "@/lib/rep-ask/invites";
 
 export const dynamic = "force-dynamic";
 // Up to 100 drip emails plus the day's pilot invitations, sent one at a time.
 export const maxDuration = 60;
 
 export async function GET(request: Request) {
+  const startedAt = Date.now();
   // Vercel Cron sends "Authorization: Bearer $CRON_SECRET" automatically when
   // the CRON_SECRET env var is set. Until it's set, we refuse — this endpoint
   // must never be publicly triggerable.
@@ -160,5 +162,11 @@ export async function GET(request: Request) {
   // unless PILOT_INVITES and HISC_PILOT_FEED_KEY are set (lib/pilot/invites.ts).
   const pilot = await runPilotInvites(admin, resend);
 
-  return NextResponse.json({ processed: (pending ?? []).length, sent, skipped, completed, pilot });
+  // The "two questions for a course" email to professionals whose request
+  // no rep has picked up. Does nothing unless REP_ASK_INVITES is set
+  // (lib/rep-ask/invites.ts). It stops starting new emails 45 seconds into
+  // this run and picks up the rest tomorrow.
+  const repAsk = await runRepAskInvites(admin, resend, startedAt + 45000);
+
+  return NextResponse.json({ processed: (pending ?? []).length, sent, skipped, completed, pilot, repAsk });
 }
